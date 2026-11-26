@@ -4067,11 +4067,11 @@
       <a href="#" class="top-btn" onclick="event.stopPropagation();window.scrollTo({top:0,behavior:'smooth'});return false;">↑ TOP</a>
       <div class="boss-meta">
         <span><strong>Zone:</strong> Convorteum</span>
-        <span><strong>NPC:</strong> <em>TBD</em></span>
-        <span><strong>Requirements:</strong> <em>TBD</em></span>
-        <span><strong>Request Phrase:</strong> <em>TBD</em></span>
-        <span><strong>Entry Phrase:</strong> <em>TBD</em></span>
-        <span><strong>Required to Request:</strong> A Cunning Plan, The Fungal Corruption &amp; An Audience with Brell Serilis</span>
+        <span><strong>NPC:</strong> Grif Iceblock &mdash; just inside Convorteum, after entering from Volska's Husk</span>
+        <span><strong>Requirements:</strong> An Audience with Brell Serilis raid</span>
+        <span><strong>Request Phrase:</strong> "willing"</span>
+        <span><strong>Entry Phrase:</strong> "ready"</span>
+        <span><strong>Required to Request:</strong> A Cunning Plan, The Fungal Corruption &amp; An Audience with Brell Serilis; Kill the Hatchlings group mission (must have access to the Convorteum zone through group progression)</span>
       </div>
       <div class="badges" style="margin-top:10px;">
         <span class="badge badge-green">Tier 9 Raid &nbsp;·&nbsp; Event 6</span>
@@ -4083,16 +4083,23 @@
     <div class="section-grid">
       <div class="info-block">
         <h3>Boss Stats</h3>
-        <div class="stat-row"><span class="label">Max Hit</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">Rampage</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">AE Rampage</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">Flurry</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">Summons</span><span class="value"><em>TBD</em></span></div>
+        <div class="stat-row"><span class="label">Max Hit &mdash; Daphris / Feonyss / Selistras / Therias</span><span class="value danger">~18,000 each</span></div>
+        <div class="stat-row"><span class="label">Rampage</span><span class="value safe">None</span></div>
+        <div class="stat-row"><span class="label">AE Rampage</span><span class="value safe">None</span></div>
+        <div class="stat-row"><span class="label">Flurry</span><span class="value safe">None</span></div>
+        <div class="stat-row"><span class="label">Perma Rooted</span><span class="value safe">Yes &mdash; all four</span></div>
+        <div class="stat-row"><span class="label">Adds</span><span class="value safe">None</span></div>
+        <div class="stat-row"><span class="label">Summons</span><span class="value "><em>TBD</em></span></div>
       </div>
       <div class="info-block">
-        <h3>Loot — <em>TBD</em></h3>
+        <h3>Loot — Known Loot</h3>
         <ul>
-          <li><em>TBD</em></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=86461" target="_blank" rel="noopener">Brightly Pulsating Crystallized Cosgrove Shard ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=86450" target="_blank" rel="noopener">Brilliantly Pulsating Crystallized Cosgrove Shard ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=89569" target="_blank" rel="noopener">Heart of the Underfoot Battle Staff ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=89586" target="_blank" rel="noopener">Knight's Heart of the First War Axe ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=89568" target="_blank" rel="noopener">Transforming Surprise of Magus Sisters ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=89473" target="_blank" rel="noopener">Twinkling Hyperfiligreed Rune ↗</a></li>
         </ul>
       </div>
     </div>
@@ -4100,26 +4107,115 @@
       <thead><tr><th>Spell</th><th>Source</th><th>Type</th><th>Effect</th><th>Counter</th></tr></thead>
       <tbody>
         <tr>
-          <td><em>TBD</em></td>
-          <td><em>TBD</em></td>
-          <td><em>TBD</em></td>
-          <td><em>TBD</em></td>
-          <td><em>TBD</em></td>
+          <td><strong class="spell-name">Energy Wave</strong></td>
+          <td><strong>All four sisters</strong></td>
+          <td>Six nearby players</td>
+          <td style="color:#e07060;">Unique debuff from each sister &mdash; lasts 10 minutes<br>Cannot be cured by any standard spell or ability</td>
+          <td>Only cure: get hit by <strong>another</strong> sister's Energy Wave &mdash; swap every 45 seconds</td>
+        </tr>
+        <tr>
+          <td><strong class="spell-name">Debilitating Energy</strong></td>
+          <td><strong>All four sisters &mdash; 16 sec after Energy Wave</strong></td>
+          <td>AE</td>
+          <td style="color:#e07060;"><strong>DT</strong> if you still carry <strong>that same sister's</strong> Energy Wave</td>
+          <td>Be on the other sister before it lands</td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong class="spell-name">Virulent Pustules</strong></td>
+          <td><strong>Therias / Feonyss</strong></td>
+          <td>Single Target &middot; Unresistable (0)</td>
+          <td style="color:#e07060;">4,800 DoT per tick (2 ticks)<br>Improved Spell Effect: Contagious Pustules &mdash; goes viral when it wears off<br>Appears in your song window</td>
+          <td>Druid group auras / Cleric wards</td>
+        </tr>
+        <tr>
+          <td><strong class="spell-name">Contagious Pustules</strong></td>
+          <td><strong>Therias / Feonyss &mdash; from Virulent Pustules</strong></td>
+          <td>Viral</td>
+          <td style="color:#e07060;">4,800 DoT per tick<br>Improved Spell Effect: Contagious Pustules<br><strong>35 Disease Counters</strong></td>
+          <td>Cure Disease &mdash; Druid group auras / Cleric wards</td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong class="spell-name">Selistras' Curse of Ineptitude</strong></td>
+          <td><strong>Selistras</strong></td>
+          <td>Targeted AE 30' &middot; Unresistable (0)</td>
+          <td style="color:#e07060;">Decrease Spell Haste by 300%<br>Decrease Attack Speed by 80%<br><strong>16 Curse Counters</strong></td>
+          <td>Cure Curse</td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong class="spell-name">Scorching Beam</strong></td>
+          <td><strong>Daphris</strong></td>
+          <td>Frontal AE 30' &middot; Unresistable (0)</td>
+          <td style="color:#e07060;">Decrease Hitpoints by 18,000</td>
+          <td>Stay off her front</td>
         </tr>
       </tbody>
     </table>
     <div class="phase-header">Emotes</div>
+    <div class="phase-block phase-red">
+      <h4>"_____ is gathering a large amount of energy from the barrier."</h4>
+      <p><strong>10 second warning</strong> for that sister's Energy Wave.</p>
+    </div>
     <div class="phase-block phase-amber">
-      <h4><em>TBD</em></h4>
-      <p><em>TBD</em></p>
+      <h4>"_____ lashes out with debilitating energy"</h4>
+      <p>The sister just AE'd her debuffs.</p>
+    </div>
+    <div class="phase-block phase-amber">
+      <h4>"You are surrounded by debilitating energy"</h4>
+      <p>You've been hit by the debuff.</p>
     </div>
     <div class="phase-header">Overview</div>
-    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;"><em>TBD</em></p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;">Trigger the event by saying <strong>"barrier"</strong> to one of the sisters.</p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;">During this event we tank <strong>FOUR Magus Sisters simultaneously</strong> while dealing with their AEs and their special emote/DT mechanic. There are no adds.</p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;">The AEs in this event are on a timer. To make sure they all happen at the same time, <strong>all four sisters must be aggroed at once</strong> &mdash; this is important for the swap mechanic below. All tanks have auto attack on before the event is triggered.</p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;"><strong>All sisters must be kept on aggro.</strong> If you leave one idle, she regenerates the others.</p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;"><strong>Each sister must be killed within 1 minute of each other.</strong></p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;">At timed intervals, EACH sister targets and casts a unique debuff on SIX nearby players &mdash; <strong>Energy Wave</strong>.</p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;">Therias and Feonyss ALSO cast <strong>Virulent Pustules</strong>. It appears in your song window: a disease DoT that goes viral when it wears off. Druids can use their group auras and Clerics their wards to help keep it cured.</p>
+    <div class="phase-header">AE Cycle</div>
+    <table class="spells-table" style="margin-bottom:.8rem;">
+      <thead><tr><th>Time</th><th>Event</th></tr></thead>
+      <tbody>
+        <tr><td><strong class="spell-name">0:00</strong></td><td>Sisters cast <strong>Energy Wave</strong> &mdash; swap sisters</td></tr>
+        <tr><td><strong class="spell-name">0:16</strong></td><td>Sisters cast <strong>Debilitating Energy</strong></td></tr>
+        <tr><td><strong class="spell-name">0:45</strong></td><td>Energy Wave again &mdash; the cycle repeats</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;">Energy Wave lasts 10 minutes and cannot be cured by any standard spell or ability. The <strong>only cure</strong> for a sister's Energy Wave is to be hit by Energy Wave from any of the other three sisters.</p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;"><strong>If you have Energy Wave on you and the SAME sister casts Debilitating Energy, you will get DT'd.</strong></p>
+    <div class="phase-header">Positioning</div>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;">The raid splits into groups, each assigned to two sisters and swapping between the two on every Energy Wave.</p>
+    <div class="phase-header">Failure / Reset</div>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;"><strong>Stay away from the First Creation event below</strong> &mdash; pulling it will reset this event.</p>
     <div class="ornament-divider">Strategy</div>
     <div class="strategy-box">
       <h3>KOS Raid Strategy</h3>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">Setup</div>
       <ol style="counter-reset:strat 0;">
-        <li><em>TBD</em></li>
+        <li>Tanks have auto attack on prior to trigger. We must ensure all four are aggroed at the same time, so they are on the same timer.</li>
+        <li>SK Harm Touch at engage.</li>
+        <li>Summon tank the sisters.</li>
+        <li>Tank with Knights.</li>
+      </ol>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">The Splits</div>
+      <ol style="counter-reset:strat 4;">
+        <li>The raid will be split into two. One split on two sisters, the other split on the other two sisters.</li>
+        <li>Split 1: <strong>Therias &amp; Feonyss</strong>.</li>
+        <li>Split 2: <strong>Daphris &amp; Selistras</strong>.</li>
+        <li>Not a balance fight, but they must die within one minute of each other. So hold at about 10%.</li>
+      </ol>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">The Swap</div>
+      <ol style="counter-reset:strat 8;">
+        <li><strong>Every 45 seconds, when the sisters cast Energy Wave, each group moves to its other sister. Everyone swaps.</strong></li>
+        <li>The reserve tank needs to run to the other sister and taunt off the current tank, so the current tank can run to the other sister.</li>
+      </ol>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">Finish</div>
+      <ol style="counter-reset:strat 10;">
+        <li>Bring all sisters to 20%, then to 10%.</li>
+        <li>Kill all sisters within one minute once they all hit 10%.</li>
+        <li><strong>NOTE: Stay away from the First Creation event below &mdash; this will reset the event.</strong></li>
       </ol>
     </div>
   </div>
@@ -4133,11 +4229,11 @@
       <a href="#" class="top-btn" onclick="event.stopPropagation();window.scrollTo({top:0,behavior:'smooth'});return false;">↑ TOP</a>
       <div class="boss-meta">
         <span><strong>Zone:</strong> Convorteum</span>
-        <span><strong>NPC:</strong> <em>TBD</em></span>
-        <span><strong>Requirements:</strong> <em>TBD</em></span>
-        <span><strong>Request Phrase:</strong> <em>TBD</em></span>
-        <span><strong>Entry Phrase:</strong> <em>TBD</em></span>
-        <span><strong>Required to Request:</strong> A Cunning Plan, The Fungal Corruption &amp; An Audience with Brell Serilis</span>
+        <span><strong>NPC:</strong> Grif Iceblock &mdash; just inside Convorteum, after entering from Volska's Husk</span>
+        <span><strong>Requirements:</strong> An Audience with Brell Serilis raid</span>
+        <span><strong>Request Phrase:</strong> "willing"</span>
+        <span><strong>Entry Phrase:</strong> "ready"</span>
+        <span><strong>Required to Request:</strong> A Cunning Plan, The Fungal Corruption &amp; An Audience with Brell Serilis; Kill the Hatchlings group mission (must have access to the Convorteum zone through group progression)</span>
       </div>
       <div class="badges" style="margin-top:10px;">
         <span class="badge badge-green">Tier 9 Raid &nbsp;·&nbsp; Event 7</span>
@@ -4149,11 +4245,16 @@
     <div class="section-grid">
       <div class="info-block">
         <h3>Boss Stats</h3>
-        <div class="stat-row"><span class="label">Max Hit</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">Rampage</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">AE Rampage</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">Flurry</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">Summons</span><span class="value"><em>TBD</em></span></div>
+        <div class="stat-row"><span class="label">Max Hit &mdash; The First Creation</span><span class="value danger">~24,000</span></div>
+        <div class="stat-row"><span class="label">Rampage</span><span class="value danger">Single target</span></div>
+        <div class="stat-row"><span class="label">AE Rampage</span><span class="value danger">Yes</span></div>
+        <div class="stat-row"><span class="label">Flurry</span><span class="value danger">Yes</span></div>
+        <div class="stat-row"><span class="label">Max Hit &mdash; Guardians &amp; Protectors</span><span class="value danger">~17,000</span></div>
+        <div class="stat-row"><span class="label">Max Hit &mdash; Shield Protectors</span><span class="value danger">~17,000</span></div>
+        <div class="stat-row"><span class="label">Max Hit &mdash; Skirmishers</span><span class="value danger">~16,000</span></div>
+        <div class="stat-row"><span class="label">Max Hit &mdash; Lava Golems</span><span class="value danger">~8,000</span></div>
+        <div class="stat-row"><span class="label">After 40:00</span><span class="value danger">Boss regen up, all adds hit harder</span></div>
+        <div class="stat-row"><span class="label">Summons</span><span class="value "><em>TBD</em></span></div>
       </div>
       <div class="info-block">
         <h3>Loot — <em>TBD</em></h3>
@@ -4166,26 +4267,166 @@
       <thead><tr><th>Spell</th><th>Source</th><th>Type</th><th>Effect</th><th>Counter</th></tr></thead>
       <tbody>
         <tr>
-          <td><em>TBD</em></td>
-          <td><em>TBD</em></td>
-          <td><em>TBD</em></td>
-          <td><em>TBD</em></td>
-          <td><em>TBD</em></td>
+          <td><strong class="spell-name">Curse of the First Creation</strong></td>
+          <td><strong>Event DT mechanic &mdash; random players</strong></td>
+          <td>Single Target</td>
+          <td style="color:#e07060;">Death touch if not cured within 30 seconds<br><strong>6 Curse Counters</strong></td>
+          <td><strong>CURE CURSE within 30 seconds</strong></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong class="spell-name">Repulsion of The First Creation</strong></td>
+          <td><strong>The First Creation</strong></td>
+          <td>PB AE 200' &middot; Chromatic (-700)</td>
+          <td style="color:#e07060;">Decrease Hitpoints by 10,000<br>Knockback (12) and Toss Up (3)</td>
+          <td>Back against a pillar or trunk &mdash; <strong>do not let the knockback leash him</strong></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong class="spell-name">Shield Maiden's Reflection</strong></td>
+          <td><strong>a Shield Maiden</strong></td>
+          <td>Self 0' &middot; Unresistable (0)</td>
+          <td style="color:#e07060;">Increase Chance to Reflect Spell by 100%</td>
+          <td><strong>MELEE DPS ONLY</strong> &mdash; no spells will land</td>
+        </tr>
+        <tr>
+          <td><strong class="spell-name">Shield Maiden's Spines</strong></td>
+          <td><strong>a Shield Maiden</strong></td>
+          <td>Self 0' &middot; Unresistable (0)</td>
+          <td style="color:#e07060;">Increase Damage Shield by 2,500<br>Mostly melee immune</td>
+          <td>Casters get close and belly cast, or you'll resist</td>
+        </tr>
+        <tr>
+          <td><strong class="spell-name">No self-buff</strong></td>
+          <td><strong>a Shield Maiden</strong></td>
+          <td>Passive</td>
+          <td style="color:#e07060;">25,000+ DD redirected onto her current target for <strong>every spell cast on her</strong></td>
+          <td><strong>DO NOT CAST ON HER</strong> &mdash; pure melee only</td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong class="spell-name">Skirmisher's Chromadrain</strong></td>
+          <td><strong>a Skirmisher</strong></td>
+          <td>Single Target &middot; Chromatic (-700)</td>
+          <td style="color:#e07060;">7,500 DoT per tick<br>Decrease Movement by 50%</td>
+          <td>Kill Skirmishers ASAP</td>
+        </tr>
+        <tr>
+          <td><strong class="spell-name">Skirmisher's Chromastrike</strong></td>
+          <td><strong>a Skirmisher</strong></td>
+          <td>Single Target &middot; Chromatic (-700)</td>
+          <td style="color:#e07060;">Decrease Hitpoints by 39,000</td>
+          <td>Kill Skirmishers ASAP</td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong class="spell-name">Death's Embrace</strong></td>
+          <td><strong>cursed humans &amp; zombies</strong></td>
+          <td>Single Target &middot; Corruption (-90)</td>
+          <td style="color:#e07060;">Decrease Hitpoints by 12,500</td>
+          <td>Charm or CC</td>
+        </tr>
+        <tr>
+          <td><strong class="spell-name">Banshee Scream</strong></td>
+          <td><strong>Banshees</strong></td>
+          <td>Single Target &middot; Corruption (-90)</td>
+          <td style="color:#e07060;">6,000 DoT</td>
+          <td>Mez or stun</td>
         </tr>
       </tbody>
     </table>
     <div class="phase-header">Emotes</div>
+    <div class="phase-block phase-red">
+      <h4>"You are cursed by the touch of The First Creation"</h4>
+      <p>You need a <strong>curse cure within 30 seconds</strong> or you will get DT'd. <strong>6 Curse Counters.</strong></p>
+    </div>
     <div class="phase-block phase-amber">
-      <h4><em>TBD</em></h4>
-      <p><em>TBD</em></p>
+      <h4>"Soandso shivers in anticipation."</h4>
+      <p>Another player has been cursed &mdash; healers, get them cured within 30 seconds.</p>
+    </div>
+    <div class="phase-block phase-amber">
+      <h4>"Minions! Prepare yourselves! They are trying to gang up on you just a few at a time!"</h4>
+      <p>Lava golems spawn when the whole raid teams up on one mob at a time.</p>
+    </div>
+    <div class="phase-block phase-red">
+      <h4>"You think you are powerful. I will show you true power, the power to uncreate!"</h4>
+      <p>40 minutes have passed &mdash; The First Creation and the adds start hitting harder.</p>
     </div>
     <div class="phase-header">Overview</div>
-    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;"><em>TBD</em></p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;">This is a <strong>TWO stage timed event</strong>. There will be timed adds and a DT mechanic for the entire event.</p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;"><strong>Stage 1</strong> clears the outer bridges and benches, then the inner circle&rsquo;s Shield Protectors and Shield Maidens. <strong>Stage 2</strong> begins when the last maiden dies and The First Creation goes live.</p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;"><strong>Any mob/add not aggroed for 1 minute will reset the event.</strong></p>
+    <div class="phase-header">Stage 1 &mdash; Bridges (Outer Circle)</div>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;">Outer circle, near the white benches. Each bridge has 3 mobs: 1 guardian &amp; 2 protectors.</p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;"><strong>Kill the guardian first, then the 2 protectors.</strong> If the guardian is not killed first, the protectors will respawn when killed. Protectors must be killed within 3 minutes of their guardian.</p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;">These reset to 100% if leashed &mdash; kill them at their bridge. No special abilities, pure melee, but they have a lot of hit points.</p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;">Each outer bench has an invisible <strong>Skirmisher</strong>. Kill them all &mdash; they reactivate after ~10 minutes.</p>
+    <div class="phase-header">Stage 1 &mdash; Inner Circle</div>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;"><strong>Shield Protectors:</strong> straight melee, not tethered. Can be pulled and killed one at a time as the raid moves clockwise around the inner circle.</p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;"><strong>Shield Maidens:</strong> perma-rooted. Each has a self-buff the raid must manage. <strong>Once the last maiden dies, The First Creation goes live.</strong></p>
+    <table class="spells-table" style="margin-bottom:1.5rem;">
+      <thead><tr><th>Shield Maiden buff</th><th>How to kill her</th></tr></thead>
+      <tbody>
+        <tr><td><strong class="spell-name">Shield Maiden's Reflection</strong></td><td>100% reflect &mdash; no spells will land. <strong>Melee DPS only.</strong></td></tr>
+        <tr><td><strong class="spell-name">Shield Maiden's Spines</strong></td><td>2,500 damage shield, mostly melee immune. Casters get close to DPS (belly cast, or you'll resist).</td></tr>
+        <tr><td><strong class="spell-name">No self-buff</strong></td><td><strong>DO NOT CAST ON HER.</strong> A 25k DD hits the MT for every cast on her. Pure melee only.</td></tr>
+      </tbody>
+    </table>
+    <div class="phase-header">Stage 2 &mdash; The First Creation</div>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;">After the last maiden dies, The First Creation becomes active, along with timed adds. Skirmishers and Lava Golems keep spawning, and the DT mechanic continues.</p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;"><strong>The First Creation must be tanked in the center near his spawn point</strong>, or he will leash and reset to 100%.</p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:.6rem;">Groups/CC are assigned to the adds &mdash; all are mezzable and stunnable. Gnolls, kobolds, sporali and cursed humans are charmable. Banshees cast Banshee Scream (6k DoT). <strong>Sporali adds may attempt to heal The First Creation.</strong></p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;"><strong>Gravity Cores</strong> drop during Stage 1. Each does <strong>3.6 million damage</strong> to The First Creation but generates instant aggro, so <strong>only the MT uses them</strong>. They disappear if you die, so leave them in the loot window &mdash; the MT loots one and uses it instantly.</p>
+    <div class="phase-header">DT Mechanic</div>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;">Random players are targeted with <strong>Curse of the First Creation</strong>. You must get a curse cure within <strong>30 seconds</strong> or you get DT'd &mdash; <strong>6 Curse Counters</strong>. Active for the entire event.</p>
+    <div class="phase-header">Event Timers</div>
+    <table class="spells-table" style="margin-bottom:.8rem;">
+      <thead><tr><th>Time</th><th>Event</th></tr></thead>
+      <tbody>
+        <tr><td><strong class="spell-name">40:00</strong></td><td>The First Creation gains increased regeneration and all adds start hitting harder. Damage keeps rising with time, eventually making the event impossible.</td></tr>
+        <tr><td><strong class="spell-name">Every 8&ndash;12 min</strong></td><td><strong>Skirmishers</strong> respawn in front of the white benches (six around the outer edge).</td></tr>
+        <tr><td><strong class="spell-name">Every 6 min</strong></td><td><strong>Lava Golems</strong> respawn in the center/lava moat.</td></tr>
+      </tbody>
+    </table>
+    <table class="spells-table" style="margin-bottom:1.5rem;">
+      <thead><tr><th>Timed Add</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td><strong class="spell-name">Skirmishers</strong></td><td>Hit for 16,000. Memblur themselves, then warp to random players &mdash; <strong>stay tight</strong>.</td></tr>
+        <tr><td><strong class="spell-name">Lava Golems</strong></td><td>Hit for 8,000. Charmable and stunnable, immune to mez. <strong>Charm them</strong>, and kill any that aren't charmed.</td></tr>
+      </tbody>
+    </table>
+    <div class="phase-header">Positioning</div>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;">Keep The First Creation in the center of the room. Bridge mobs must be killed at their bridge or they will reset.</p>
+    <div class="phase-header">Failure / Reset</div>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;">Any mob/add not aggroed for 1 minute will reset the event.</p>
     <div class="ornament-divider">Strategy</div>
     <div class="strategy-box">
       <h3>KOS Raid Strategy</h3>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">Stage 1 &mdash; Outer Ring</div>
       <ol style="counter-reset:strat 0;">
-        <li><em>TBD</em></li>
+        <li>Raid stays tight. Kill one set of bridge mobs at a time (Guardians &amp; Protectors). These must be killed at their spawn point or they will leash.</li>
+        <li><strong>Guardians must die first, then the Protectors.</strong></li>
+        <li>No special abilities &mdash; pure melee, but they have a lot of hit points.</li>
+        <li>Every bench around the outside will have an invisible Skirmisher that needs to be killed.</li>
+        <li>Move around the outer ring killing Guardians/Protectors &amp; Skirmishers.</li>
+        <li>Skirmishers reactivate at ~10 minutes. We want to be done with the outer ring before they respawn.</li>
+        <li><strong>Leave any Gravity Cores that drop in the loot window for now</strong> &mdash; they will be going to the MT for The First Creation fight.</li>
+      </ol>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">Stage 1 &mdash; Inner Circle</div>
+      <ol style="counter-reset:strat 7;">
+        <li>Once all outer mobs are dead, the entire raid moves into the inner circle.</li>
+        <li>Pull and kill the inner adds &mdash; Shield Protectors &amp; lava golems.</li>
+        <li>Lava golems spawn if the raid is all attacking one target.</li>
+        <li>Once the adds are cleared, attack the Shield Maidens, based on each one's buff.</li>
+      </ol>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">Stage 2 &mdash; The First Creation</div>
+      <ol style="counter-reset:strat 11;">
+        <li>Assign one group to kill Shield Protectors as they respawn during The First Creation fight.</li>
+        <li>The First Creation casts a knockback &mdash; place your back against a pillar or trunk to try to block it. <strong>DO NOT LET THE KNOCKBACK LEASH THE FIRST CREATION.</strong></li>
+        <li>The MT loots the Gravity Cores and uses them on The First Creation. They do 3.6 million damage but generate instant aggro &mdash; <strong>only the MT uses them</strong>.</li>
+        <li>The cores disappear if you die, so leave them in the loot window; the MT loots one and uses it instantly.</li>
+        <li><strong>Curse cure anyone with Curse of the First Creation within 30 seconds</strong> &mdash; 6 Curse Counters.</li>
+        <li>Kill The First Creation before the 40 minute mark.</li>
       </ol>
     </div>
   </div>

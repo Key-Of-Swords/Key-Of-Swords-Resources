@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>House of Thule — Player Housing Guide | Key of Swords</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<script>try{if(localStorage.getItem('kos-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0f0d0b;
+    --bg-2: #17130f;
+    --card: #1d1813;
+    --card-2: #241e17;
+    --line: #3a3026;
+    --text: #e9e1d3;
+    --muted: #a99c87;
+    --gold: #d4a74a;
+    --gold-2: #f0c96a;
+    --accent: #7fb38a;
+    --warn: #d98a5b;
+    --link: #e8bd62;
+    --chip: #2c241b;
+    --shadow: 0 6px 24px rgba(0,0,0,.45);
+  }
+  [data-theme="light"] {
+    --bg: #f4eee2;
+    --bg-2: #ebe2d1;
+    --card: #fffaf0;
+    --card-2: #f6eedd;
+    --line: #d9cbb0;
+    --text: #2a2218;
+    --muted: #6f604b;
+    --gold: #9a6d17;
+    --gold-2: #7d560b;
+    --accent: #2f7a45;
+    --warn: #a4501f;
+    --link: #8a5a00;
+    --chip: #efe4cd;
+    --shadow: 0 6px 20px rgba(80,60,20,.12);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+  body {
+    margin: 0;
+    background: radial-gradient(ellipse at top, var(--bg-2), var(--bg) 60%) fixed;
+    color: var(--text);
+    font-family: "Crimson Pro", Georgia, serif;
+    font-size: 18px;
+    line-height: 1.55;
+    transition: background .25s, color .25s;
+  }
+  a { color: var(--link); text-decoration: none; border-bottom: 1px dotted var(--link); }
+  a:hover { color: var(--gold-2); border-bottom-style: solid; }
+  h1, h2, h3 { font-family: "Cinzel", serif; letter-spacing: .03em; }
+  .wrap { max-width: 1150px; margin: 0 auto; padding: 0 20px; }
+
+  /* Header */
+  header.hero { padding: 48px 0 26px; text-align: center; border-bottom: 1px solid var(--line); }
+  .guild { font-family: "Cinzel", serif; color: var(--muted); letter-spacing: .3em; font-size: 13px; text-transform: uppercase; }
+  .hero h1 { margin: 10px 0 6px; font-size: clamp(30px, 5vw, 48px); color: var(--gold); }
+  .hero .sub { color: var(--muted); font-style: italic; margin: 0; }
+
+  .theme-toggle {
+    position: fixed; top: 14px; right: 16px; z-index: 50;
+    background: var(--card); color: var(--text); border: 1px solid var(--line);
+    border-radius: 999px; padding: 7px 14px; cursor: pointer;
+    font-family: "Cinzel", serif; font-size: 13px; box-shadow: var(--shadow);
+  }
+  .theme-toggle:hover { border-color: var(--gold); }
+
+  /* Nav */
+  nav.toc {
+    position: sticky; top: 0; z-index: 40;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav.toc .wrap { display: flex; gap: 8px; overflow-x: auto; padding: 10px 20px; scrollbar-width: thin; }
+  nav.toc a {
+    white-space: nowrap; border: 1px solid var(--line); border-radius: 999px;
+    padding: 4px 12px; font-size: 15px; color: var(--text); background: var(--chip);
+  }
+  nav.toc a:hover, nav.toc a.active { border-color: var(--gold); color: var(--gold); }
+
+  /* Stats */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 26px 0 10px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; box-shadow: var(--shadow); }
+  .stat .v { font-family: "Cinzel", serif; font-size: 26px; color: var(--gold); line-height: 1.1; }
+  .stat .k { color: var(--muted); font-size: 15px; }
+
+  /* Sections */
+  section { margin: 34px 0; }
+  section > h2 {
+    font-size: 26px; color: var(--gold); margin: 0 0 14px;
+    padding-bottom: 8px; border-bottom: 1px solid var(--line);
+    display: flex; align-items: center; gap: 10px;
+  }
+  section > h2 .num { font-size: 14px; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 1px 7px; }
+  h3 { font-size: 19px; margin: 22px 0 8px; color: var(--text); }
+  p { text-align: justify; margin: 0 0 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; box-shadow: var(--shadow); margin-bottom: 14px; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+  ul, ol { margin: 0 0 12px; padding-left: 22px; }
+  li { margin: 4px 0; }
+  .callout { border-left: 4px solid var(--gold); background: var(--card-2); padding: 12px 16px; border-radius: 0 10px 10px 0; margin: 12px 0; }
+  .callout.warn { border-left-color: var(--warn); }
+  .callout.tip { border-left-color: var(--accent); }
+  .callout b:first-child { font-family: "Cinzel", serif; font-size: 14px; letter-spacing: .05em; }
+  kbd, code {
+    font-family: "JetBrains Mono", monospace; font-size: 14px;
+    background: var(--chip); border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px;
+  }
+  .tag { display: inline-block; font-size: 13px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); background: var(--chip); color: var(--muted); }
+  .t1 { color: #8fc1e3; border-color: #4b6b80; }
+  .t2 { color: #9ed39b; border-color: #4f7a4c; }
+  .t3 { color: #e3b46a; border-color: #8a6a35; }
+  .t4 { color: #e38a8a; border-color: #8a4040; }
+  [data-theme="light"] .t1 { color: #1f5d85; }
+  [data-theme="light"] .t2 { color: #2b6b27; }
+  [data-theme="light"] .t3 { color: #8a5a00; }
+  [data-theme="light"] .t4 { color: #9b2c2c; }
+
+  /* Tables */
+  .tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); background: var(--card); }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; }
+  th, td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { font-family: "Cinzel", serif; font-size: 13px; letter-spacing: .05em; color: var(--muted); background: var(--card-2); position: sticky; top: 0; }
+  th.sortable { cursor: pointer; user-select: none; }
+  th.sortable:hover { color: var(--gold); }
+  th.sortable::after { content: " ⇅"; opacity: .4; }
+  tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: var(--card-2); }
+  td.num { font-family: "JetBrains Mono", monospace; font-size: 14px; white-space: nowrap; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; align-items: center; }
+  .controls button, .controls select {
+    font-family: "Crimson Pro", serif; font-size: 15px; background: var(--chip); color: var(--text);
+    border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; cursor: pointer;
+  }
+  .controls button.on { border-color: var(--gold); color: var(--gold); }
+  .progress { flex: 1; min-width: 200px; display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 15px; }
+  .bar { flex: 1; height: 8px; background: var(--chip); border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+  .bar > span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--gold), var(--gold-2)); transition: width .3s; }
+  input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--gold); cursor: pointer; }
+  tr.done td { opacity: .55; }
+  tr.done td:first-child { opacity: 1; }
+
+  /* Steps */
+  ol.steps { counter-reset: s; list-style: none; padding: 0; }
+  ol.steps li { counter-increment: s; position: relative; padding: 8px 0 8px 44px; border-bottom: 1px dashed var(--line); }
+  ol.steps li:last-child { border-bottom: none; }
+  ol.steps li::before {
+    content: counter(s); position: absolute; left: 0; top: 8px; width: 30px; height: 30px; border-radius: 50%;
+    display: grid; place-items: center; font-family: "Cinzel", serif; font-size: 14px;
+    background: var(--chip); border: 1px solid var(--gold); color: var(--gold);
+  }
+
+  footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 24px 0 40px; color: var(--muted); font-size: 15px; }
+  footer ul { columns: 2; column-gap: 30px; }
+  @media (max-width: 700px) { footer ul { columns: 1; } body { font-size: 17px; } }
+  .back-top { position: fixed; bottom: 18px; right: 18px; background: var(--card); border: 1px solid var(--line); border-radius: 50%; width: 42px; height: 42px; display: grid; place-items: center; color: var(--gold); box-shadow: var(--shadow); }
+  .back-btn { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; font-family: Arial, sans-serif; font-size: 13px; line-height: normal; color: #e8a020; text-decoration: none; border: 1px solid #2a2a4a; background: #16213e; padding: 6px 14px; border-radius: 6px; transition: border-color 0.15s, background 0.3s; }
+  .back-btn:hover { border-color: #e8a020; color: #e8a020; border-bottom-style: solid; }
+  [data-theme="light"] .back-btn { background: #e0d4bc; border-color: #c0a878; color: #8a5a10; }
+  [data-theme="light"] .back-btn:hover { border-color: #8a5a10; color: #8a5a10; }
+</style>
+</head>
+<body>
+
+<button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">☀ Light</button>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="guild">Key of Swords · Teek</div>
+    <h1>House of Thule — Player Housing</h1>
+    <p class="sub">Neighborhoods, plots, houses, upkeep, decorating, trophies and guild halls</p>
+    <a class="back-btn" href="hot.html">&#8592; House of Thule</a>
+  </div>
+</header>
+
+<nav class="toc" id="toc">
+  <div class="wrap">
+    <a href="#start">Getting Started</a>
+    <a href="#plots">Neighborhoods &amp; Plots</a>
+    <a href="#houses">Houses</a>
+    <a href="#upkeep">Upkeep &amp; Escrow</a>
+    <a href="#placing">Placing Items</a>
+    <a href="#storage">Storage</a>
+    <a href="#access">Permissions</a>
+    <a href="#trophies">Trophies</a>
+    <a href="#moving">Moving</a>
+    <a href="#guild">Guild Halls</a>
+    <a href="#vendors">Vendors</a>
+    <a href="#ref">Quick Reference</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <div class="stats">
+    <div class="stat"><div class="v">Oct 12, 2010</div><div class="k">Housing launched with HoT (EQ's 17th expansion)</div></div>
+    <div class="stat"><div class="v">Sunrise Hills</div><div class="k">Every neighborhood is an instance of this zone</div></div>
+    <div class="stat"><div class="v">71 + 4</div><div class="k">Player plots + guild plots per neighborhood</div></div>
+    <div class="stat"><div class="v">1</div><div class="k">House per plot</div></div>
+    <div class="stat"><div class="v">12</div><div class="k">HoT trophies (one per zone)</div></div>
+    <div class="stat"><div class="v">4 → 8</div><div class="k">Active trophy slots (8 with Trophy Collector AA)</div></div>
+  </div>
+
+  <!-- 1 -->
+  <section id="start">
+    <h2><span class="num">01</span> Getting Started</h2>
+    <p>Player housing arrived with House of Thule and requires owning the expansion. Housing is built around three layers: a <b>plot</b> of land you buy in a neighborhood, a <b>house</b> you place on that plot, and the <b>placeable items</b> you decorate both with. Houses also double as extra storage, a social space for the guild, and the home for your trophies, which feed bonuses into the tribute system.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>Getting to the neighborhoods</h3>
+        <ul>
+          <li>Go to the <b>Guild Lobby</b> and head to the new wing in the <b>northwest</b> (to the left when facing the Magus, past the billboards).</li>
+          <li>Click the <b>gate</b> to open the Neighborhood Search and pick a neighborhood.</li>
+          <li>At launch, <b>Anna</b> in the new lobby wing was the contact for shopping for a plot.</li>
+          <li>Inside, speak with <b>Christine</b> (Housing Information) for an in-game walkthrough using the keywords <i>plot, find, house, place</i> and <i>travel</i>.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Free starter house</h3>
+        <p>Talk to <b>Secalna Galnor</b> in the Plane of Knowledge for the housing tutorial quest. It walks you through the Guild Lobby, the neighborhood gate and Christine, and rewards a <b>Behroe Style Stone Hut, Stucco Interior</b>.</p>
+        <div class="callout tip"><b>TIP</b> — A hut has no vault space, so it only holds housing (real estate) items. It's a decent starter, but storage players will want a House tier or higher.</div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>First-time checklist</h3>
+      <ol class="steps">
+        <li>Pick a neighborhood at the Guild Lobby gate (or use a guild village if Key of Swords has one).</li>
+        <li>Click the <b>spring contraption</b> by the zone line to list every plot; sort by area, address, type or owner and filter for vacant plots.</li>
+        <li>Click a plot's <b>stone marker</b> or low stone border to see its price, upkeep, item capacity and pet cap, then buy it.</li>
+        <li>Buy a house from <b>Indy</b> (one-room) or <b>Ragthar</b> (three-room), or use your free tutorial hut.</li>
+        <li>Stand on your plot, drop the house from your cursor onto the plot square (it shows green when valid) and left-click to place it.</li>
+        <li>Open the Real Estate window with <kbd>Shift</kbd>+<kbd>M</kbd> and deposit funds into <b>escrow</b> so upkeep never lapses.</li>
+        <li>Place any trophies you've earned, then turn on Trophy Tribute.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="plots">
+    <h2><span class="num">02</span> Neighborhoods &amp; Plots</h2>
+    <p>Neighborhoods are instanced copies of Sunrise Hills, each with its own name. The game opens a new neighborhood automatically as existing ones fill, and neighborhoods that empty out completely are shut down. Each one has <b>71 player plots</b> and <b>4 guild plots</b>. You can move between neighborhoods, or reopen the search tool, from the gate inside the zone; the shimmering portal to the left of the gate takes you back out.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>Ownership rules</h3>
+        <ul>
+          <li><b>Plot limit:</b> two plots per character at launch, in the same or different neighborhoods. Allakhazam's current wiki lists <b>three</b>, so the cap was raised after launch.</li>
+          <li><b>One house per plot.</b></li>
+          <li>A guild may own only <b>one guild plot</b> across all neighborhoods.</li>
+          <li>You can hand a plot to someone else by targeting them and choosing <b>transfer</b>.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Pets in yards</h3>
+        <ul>
+          <li>Yards have a pet cap of about one-tenth of plot capacity: <b>4, 5 or 6</b> pets.</li>
+          <li>Only <b>2 pets per plot</b> can be set to wander.</li>
+          <li>Houses have <b>no pet limit</b>.</li>
+          <li>The cap shows in the purchase window and in the Real Estate Items window.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Plot streets</h3>
+    <p>Most plots are about the same size; the pricier ones mostly buy you a better view, more seclusion, and a little more item capacity. Click a column header to sort.</p>
+    <div class="controls" id="plotFilters">
+      <button data-cap="all" class="on">All</button>
+      <button data-cap="90">Capacity 90</button>
+      <button data-cap="105">Capacity 105</button>
+      <button data-cap="120">Capacity 120</button>
+    </div>
+    <div class="tbl-wrap">
+      <table id="plotTable">
+        <thead>
+          <tr>
+            <th class="sortable" data-type="text">Street</th>
+            <th class="sortable" data-type="num">Price*</th>
+            <th class="sortable" data-type="num">Plots</th>
+            <th class="sortable" data-type="num">Daily Upkeep</th>
+            <th class="sortable" data-type="num">Item Capacity</th>
+            <th class="sortable" data-type="num">Pet Cap</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p style="font-size:15px;color:var(--muted);margin-top:8px">*Price column copied from Allakhazam's plot overview, which doesn't state a unit. The plot stone shows the exact cost in-game. Counts total 71 plots.</p>
+  </section>
+
+  <!-- 3 -->
+  <section id="houses">
+    <h2><span class="num">03</span> Houses</h2>
+    <p>A house is itself a placeable item. Once it's on your plot, click the front door (or right-click the house and choose <i>enter</i>) to zone into its private interior, and leave through the front door to return to the yard. The inside doesn't have to match the outside: every house name lists both an <b>exterior style and material</b> and an <b>interior finish</b> (Stone, Stucco or Wood), for example <i>Monel Style Brick Domicile, Stone Interior</i>.</p>
+
+    <div class="grid2">
+      <div class="card">
+        <h3>One-room houses</h3>
+        <p><b>Styles:</b> Behroe, Cobbler<br><b>Sold by:</b> Indy (One Room Houses)<br><b>Total items:</b> 300</p>
+        <p>A Behroe Style Stone House has a 5,000 pp merchant value. A Real Estate Deed reward notes that Indy sells the one-room Residences for about 5,249 pp.</p>
+      </div>
+      <div class="card">
+        <h3>Three-room houses</h3>
+        <p><b>Styles:</b> Monel, Zimel<br><b>Sold by:</b> Ragthar (Three Room Houses)<br><b>Total items:</b> 500</p>
+        <p>Three-room houses run about 10,000 pp. For example, the Monel Style Brick Domicile has a 10,000 pp merchant value and upkeep of 7p 3g 5s per day.</p>
+      </div>
+    </div>
+
+    <h3>Storage by house level</h3>
+    <p>"Any items" are vault slots: non-housing items like gear and tradeskill components. They come out of the house's total, so a full vault leaves fewer slots for decorations.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Level</th><th>One-room (Behroe / Cobbler)</th><th>Three-room (Monel / Zimel)</th></tr></thead>
+        <tbody>
+          <tr><td><b>Hut</b></td><td class="num">300 total · 0 any</td><td class="num">500 total · 0 any</td></tr>
+          <tr><td><b>House</b></td><td class="num">300 total · 60 any</td><td class="num">500 total · 75 any</td></tr>
+          <tr><td><b>Residence</b></td><td class="num">300 total · 150 any</td><td class="num">500 total · 150 any</td></tr>
+          <tr><td><b>Domicile</b></td><td class="num">300 total · 250 any</td><td class="num">500 total · 300 any</td></tr>
+          <tr><td><b>Manor</b></td><td class="num">—</td><td class="num">500 total · 300 any</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn"><b>NUMBERS CHANGED OVER TIME</b> — The launch-day guide described the top house as 300 items with 60 vault slots and a cheaper house as 100 items with 40. Christine's in-game dialogue also gives smaller figures than the table above. The table reflects Allakhazam's current wiki; check the item's description before you buy.</div>
+
+    <h3>Manors and special houses</h3>
+    <div class="grid2">
+      <div class="card">
+        <h3>Manors</h3>
+        <ul>
+          <li>Sold for Loyalty points by <b>Alerynril the Loyal</b> (Loyalist vendor) and on the <b>Marketplace</b>, not by platinum vendors.</li>
+          <li>Marketplace house descriptions say they hold up to <b>300 items</b> and have <b>no upkeep</b>.</li>
+          <li>Loyalty prices have risen over the years (one player reported 432 points), so check the vendor.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Special houses (later releases)</h3>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>House</th><th>Source</th><th>Rooms</th><th>Total / Any</th></tr></thead>
+            <tbody>
+              <tr><td>Hermit's Hideaway</td><td>Legends of Norrath</td><td class="num">1</td><td class="num">400 / 300</td></tr>
+              <tr><td>Evantil's Abode</td><td>Rain of Fear CE</td><td class="num">2</td><td class="num">600 / 300</td></tr>
+              <tr><td>Hive of the Bixie</td><td>Call of the Forsaken CE</td><td class="num">1</td><td class="num">600 / 300</td></tr>
+              <tr><td>The Wayward Lady</td><td>The Darkened Sea CE</td><td class="num">3 lvls</td><td class="num">600 / 300</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="upkeep">
+    <h2><span class="num">04</span> Upkeep &amp; Escrow</h2>
+    <p>Plots, houses and some placed items each carry a daily upkeep. Your total is the plot's upkeep plus the upkeep of every placed item in the yard and in the house; items sitting in the shed or closet cost nothing. Upkeep is listed per day but charged about once an hour at 1/24 of the daily rate, drawn from the plot's <b>escrow</b> account.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>Paying</h3>
+        <ul>
+          <li>Open the manage window (<kbd>Shift</kbd>+<kbd>M</kbd>, or click your plot's stone border and choose <i>manage</i>) and use the upkeep pane.</li>
+          <li>Drop currency from your cursor onto the window to deposit. You can prepay as far ahead as you like.</li>
+          <li><b>Plot</b> upkeep can be paid in Doubloons, Orux, Phosphenes, Faycitum or Chronobines. <b>Houses and items</b> require platinum.</li>
+          <li>Anyone with <i>Deposit Upkeep</i> permission can contribute, not just the owner.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>When escrow runs dry</h3>
+        <ul>
+          <li>The plot and its items lock: nothing can be moved or used, and houses can't be entered until you add funds.</li>
+          <li>A priced item that runs out of funds drops into the shed or closet and can't be placed again until escrow is refilled.</li>
+          <li>Placing an item without enough escrow gives a warning, and the item is pulled at the next charge if you don't top up.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout warn"><b>90-DAY RULE</b> — If the owning character doesn't log in for 90 days, the plot goes back on the market. Your items are packed into a moving crate on the character and unused escrow is refunded, but the plot's purchase price is <b>not</b> refunded.</div>
+  </section>
+
+  <!-- 5 -->
+  <section id="placing">
+    <h2><span class="num">05</span> Placing &amp; Decorating</h2>
+    <p>Only placeable items can go on a plot or in a house, and each item's description says where it's allowed (yards, guild yards, houses, guild halls). Some items are house-only and others are yard-only; houses themselves can only go on plots. To start, stand on your plot or inside your house and drop the item from your cursor, or pick it from the Real Estate Items window. The item shows <b>green</b> where it can go and <b>red</b> where it can't; left-click while it's green to set it. A key-binding overlay appears in placement mode by default.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>Controls</h3>
+        <div class="tbl-wrap">
+          <table>
+            <tbody>
+              <tr><td><kbd>Left-click</kbd></td><td>Place the item (when green)</td></tr>
+              <tr><td><kbd>Ctrl</kbd> + mouse</td><td>Rotate on two axes</td></tr>
+              <tr><td><kbd>Mouse wheel</kbd></td><td>Rotate on the third axis</td></tr>
+              <tr><td><kbd>Alt</kbd> + mouse fwd/back</td><td>Resize (within the item's limits)</td></tr>
+              <tr><td><kbd>Shift</kbd>+<kbd>Z</kbd></td><td>Cycle placement modes</td></tr>
+              <tr><td><kbd>Shift</kbd>+<kbd>M</kbd></td><td>Real Estate management window</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Placement modes</h3>
+        <ul>
+          <li><b>Collision:</b> the item moves with the mouse and settles on the floor or ceiling. It doesn't need line of sight but does need a flat horizontal surface. It's also the mode for stacking items.</li>
+          <li><b>Cursor:</b> the item jumps to wherever your cursor points. It's easier to use but needs clear line of sight and a flat horizontal surface.</li>
+          <li><b>Wall:</b> for wall items only. They snap flush to vertical surfaces, and rotating slides them along the wall.</li>
+          <li><b>Free Placement:</b> only for items marked free-placeable. They can float, overlap, or sink into the ground.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout tip"><b>TIP</b> — To put something up high, raise it in Cursor mode, then switch to Collision mode and slide it onto a hidden surface. Builders recommend Free Placement for precise work and Wall mode for walls and doors.</div>
+    <h3>What you can place</h3>
+    <p>You can place furniture and decorations (chairs, tables, beds, paintings, lamps, trees, fences), tradeskill stations, pet NPCs (some with right-click actions and dialogue), trophies, storage crates, art and architectural pieces, action figures that play lore and old-school music, and weapons hung on walls. Furniture can also be crafted. The House of Thule painting from both the standard and Collector's Editions is placeable too. Only the owner can add or pick up <b>No Drop</b> and <b>Lore</b> items.</p>
+  </section>
+
+  <!-- 6 -->
+  <section id="storage">
+    <h2><span class="num">06</span> Storage: Shed, Closet, Vault &amp; Crates</h2>
+    <div class="grid2">
+      <div class="card">
+        <h3>Where items live</h3>
+        <ul>
+          <li><b>Shed:</b> the plot's storage. Yard items that aren't placed are "in the shed," and they count toward the plot's cap.</li>
+          <li><b>Closet:</b> the house's storage. Interior items that aren't placed are "in the closet."</li>
+          <li><b>Vault:</b> slots for non-housing items such as gear and components. They count toward the house total but have their own lower cap.</li>
+        </ul>
+        <p>The plot and house caps stay separate. A 30-item plot with a 100-item house can list 130 items, but the plot itself still tops out at 30.</p>
+      </div>
+      <div class="card">
+        <h3>Real Estate Items window</h3>
+        <ul>
+          <li>While you're on the plot or in the house, it shows every plot and house item in one list, and you can move items between the house and your inventory.</li>
+          <li>Labels: <b>V</b> = vault item, <b>P</b> = pet.</li>
+          <li>The right side shows your total limit, vault limit and yard pet count.</li>
+          <li>The <b>Crate</b> button packs the selected items into a storage crate.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Storage crates</h3>
+      <p>A crate must be placed, on the plot or in the house, before you can use it; it doesn't work from the shed or closet. Only <b>one crate per plot</b> is allowed. You can buy crates from vendors or find them in the world, and a whole plot can be packed into one if the crate has room. For storage, houses can be shared with alts and guildmates through the access list (see the next section). Players have also stored tradeable quest items there for guildmates, and the most storage-minded own 20 or more houses across their characters.</p>
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section id="access">
+    <h2><span class="num">07</span> Permissions &amp; Access</h2>
+    <p>Anyone can walk onto a plot, but entering houses and touching items is controlled by access levels. You can grant access to characters by name or to <b>Owner's Clubs</b> such as your fellowship or guild ranks.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>Access levels (current)</h3>
+        <p>Owner (fixed) › Co-Owner › Trustee › Friend › Acquaintance › Visitor › Everyone</p>
+        <p style="font-size:16px;color:var(--muted)">At launch there were four groups with these defaults: <b>Everyone</b> and <b>Visitor</b> could only enter houses, <b>Friend</b> could interact with items and deposit upkeep, and <b>Trustee</b> had every permission an owner can assign.</p>
+      </div>
+      <div class="card">
+        <h3>Assignable permissions</h3>
+        <ul>
+          <li><b>Enter</b> houses on the plot</li>
+          <li><b>Deposit / Withdraw</b> upkeep</li>
+          <li><b>Add / Remove / Move</b> items (No Drop and Lore stay owner-only)</li>
+          <li><b>Interact</b> with pets, bankers and tradeskill stations</li>
+          <li><b>Receive buffs</b>, <b>mail items</b>, add or remove crates and houses</li>
+          <li><b>Manage:</b> edit access, but only for groups below your own level</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 -->
+  <section id="trophies">
+    <h2><span class="num">08</span> Trophies</h2>
+    <p>Trophies are the main gameplay reward of housing. Each House of Thule zone has a <b>"Savior of …"</b> achievement (40 points, found under Achievements › General), earned by completing every task and mission in that zone. The reward is a No Trade placeable trophy. Once the trophy is placed on your plot or in your house, it unlocks a new option in your tribute window.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>How they work</h3>
+        <ul>
+          <li>The bonus only works for the <b>owner</b>, and only while the trophy is placed. Picking it up or moving it to the shed or closet removes the buff.</li>
+          <li>Select the benefit in the tribute window while standing at the plot or house where it's placed.</li>
+          <li>Selecting a benefit doesn't turn it on; you have to switch <b>Trophy Tribute</b> on, and then all selected benefits activate together.</li>
+          <li>Trophy Tribute charges every 10 minutes from the same tribute point pool as Personal Tribute, and its bonuses stack with personal tribute.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Tiers &amp; slots</h3>
+        <ul>
+          <li>Each trophy has <b>5 tiers</b>, and each tier is upgraded separately.</li>
+          <li>Tier level requirements climb from <b>70 to 90</b>.</li>
+          <li>You get <b>4</b> active trophy benefits by default, raised to <b>8</b> by the Trophy Collector AA (unlocked through collection achievements).</li>
+          <li>The trophy doesn't "evolve"; tiers are chosen in the tribute window.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>All 12 House of Thule trophies</h3>
+    <div class="controls">
+      <button data-tier="all" class="on">All tiers</button>
+      <button data-tier="1">Tier 1 zones</button>
+      <button data-tier="2">Tier 2 zones</button>
+      <button data-tier="3">Tier 3 zones</button>
+      <button data-tier="4">Tier 4 zones</button>
+      <div class="progress"><span id="trophyCount">0 / 12 earned</span><div class="bar"><span id="trophyBar"></span></div></div>
+      <button id="trophyReset" title="Clear all checkmarks">Reset</button>
+    </div>
+    <div class="tbl-wrap">
+      <table id="trophyTable">
+        <thead>
+          <tr><th>Earned</th><th>Zone</th><th>Trophy</th><th>Tier 1</th><th>Tier 5</th><th>Tribute Cost (T1–T5)</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p style="font-size:15px;color:var(--muted);margin-top:8px">Checkmarks save in this browser. Cost is tribute points per 10-minute cycle. Best picks depend on class: casters usually want Burning Towers, Phylacteries, Bookkeeper and Ice Spiral, while tanks and melee lean toward Sleep, Dreams, Rooms and House.</p>
+    <div class="callout warn"><b>NOTE</b> — Trophy of the Garden Path's run speed doesn't stack with the run speed AA.</div>
+  </section>
+
+  <!-- 9 -->
+  <section id="moving">
+    <h2><span class="num">09</span> Moving to a New Plot</h2>
+    <div class="card">
+      <ol class="steps">
+        <li>Buy a <b>Moving Crate</b> from <b>Ardak McMahon</b>, the Barkeep, in the hut by the zone line to the Guild Lobby.</li>
+        <li>Stand on your plot, open the estate window's <b>Layout</b> tab, and save both your house and yard layouts.</li>
+        <li>Place the crate in the yard and click <b>Pack</b>. If you pick up the house with items inside, it keeps those items and their layout.</li>
+        <li>Travel to your new plot.</li>
+        <li>Place the crate, then choose <b>Unpack</b> from the estate window.</li>
+        <li>Open the Layout tab and <b>load</b> your saved layout.</li>
+      </ol>
+      <p>Choosing <i>move out</i> from the manage window packs everything into a moving crate and returns the plot to unowned.</p>
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section id="guild">
+    <h2><span class="num">10</span> Guild Plots, Villages &amp; Halls</h2>
+    <p>Each neighborhood has four guild plots, and a guild can own one across all neighborhoods. In-game, buying a guild plot requires the right permission in the guild management tool.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>Guild village</h3>
+        <p>A <b>Guild Writ of the Sunrise</b> from the cash store creates a private neighborhood that belongs to the guild (not to the member who used the writ). It appears in the Neighborhood Search as "<i>Guild Name</i> Village." Only guild members can buy plots there, and the guild gets its choice of the four guild-hall lots. A guild can have more than one village but still only one guild hall.</p>
+        <div class="callout tip"><b>FOR KOS</b> — A village keeps everyone's houses together instead of scattered across public neighborhoods, which saves running around.</div>
+      </div>
+      <div class="card">
+        <h3>Neighborhood guild halls</h3>
+        <p>Placeable guild halls came after House of Thule (four variants by the time Veil of Alaris went live), alongside the original free Guild Hall. All four have upkeep.</p>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>Hall</th><th>Bought with</th><th>Capacity</th></tr></thead>
+            <tbody>
+              <tr><td>Standard</td><td>Platinum</td><td class="num">1,000</td></tr>
+              <tr><td>Modest</td><td>Platinum</td><td class="num">1,500</td></tr>
+              <tr><td>Grand</td><td>Station Cash</td><td class="num">~1,500</td></tr>
+              <tr><td>Palatial</td><td>Station Cash</td><td class="num">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:16px;margin-top:10px">To pay guild hall escrow, go out the default door to the front yard, click the <b>stone kiosk</b>, choose <i>Manage</i>, and use <i>Add Week</i> or <i>Add Day</i>. The hall is lost if escrow runs out.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 -->
+  <section id="vendors">
+    <h2><span class="num">11</span> Sunrise Hills Vendors &amp; NPCs</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>NPC</th><th>Role</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://everquest.allakhazam.com/db/npc.html?id=35724" target="_blank" rel="noopener">Christine</a></td><td>Housing information and tutorial dialogue</td></tr>
+          <tr><td>Indy</td><td>One-room houses (Behroe, Cobbler)</td></tr>
+          <tr><td>Ragthar</td><td>Three-room houses (Monel, Zimel)</td></tr>
+          <tr><td>Ardak McMahon</td><td>Barkeep, sells moving crates</td></tr>
+          <tr><td>Brent Harnak</td><td>Guild hall accessories</td></tr>
+          <tr><td>Darix D'Unnar · Lorreal Songsword</td><td>Stone carved and stone chiseled furniture</td></tr>
+          <tr><td>Elliere Freegaze · Erinn Hume · Neliths Sylnis</td><td>Wood carved, wood crafted and wood hewn furniture</td></tr>
+          <tr><td>Darlenna Everhot</td><td>Miscellaneous furniture</td></tr>
+          <tr><td>Kal'ture Ashan</td><td>Alaran furniture</td></tr>
+          <tr><td>Gebsle Nogflop</td><td>House pets</td></tr>
+          <tr><td>Garik Nogflop</td><td>The Master Collector</td></tr>
+          <tr><td>Claire Nybright</td><td>Paintings</td></tr>
+          <tr><td>Banker Fraener</td><td>Banker</td></tr>
+          <tr><td>Postmaster Aric Songfairer</td><td>Parcel delivery</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:12px">Builders say the vendors in the bank building on <b>Market Street</b> sell basic building pieces. Teleport pads around the neighborhood speed up travel, and <b>anchors</b> placed in a house or yard make getting home easier. Free accounts can't place anchors in guild halls or guild plots, so for them a house is the option.</p>
+  </section>
+
+  <!-- 12 -->
+  <section id="ref">
+    <h2><span class="num">12</span> Quick Reference</h2>
+    <div class="tbl-wrap">
+      <table>
+        <tbody>
+          <tr><td><kbd>Shift</kbd>+<kbd>M</kbd></td><td>Real Estate management window (or EQ Button › Real Estate › Manage)</td></tr>
+          <tr><td><kbd>Shift</kbd>+<kbd>Z</kbd></td><td>Cycle placement modes</td></tr>
+          <tr><td><code>/outputfile realestate</code></td><td>Export your housing inventory to a text file in the top-level EverQuest folder</td></tr>
+          <tr><td><code>/outputfile guildhall</code></td><td>Export the guild hall inventory</td></tr>
+          <tr><td>Spring contraption</td><td>Plot directory with sort and filter, near the Guild Lobby zone line</td></tr>
+          <tr><td><b>?</b> button</td><td>Detailed help on every housing window</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Sources</b> (housing has been patched since 2010, so verify capacities and prices in-game):</p>
+    <ul>
+      <li><a href="https://www.everquest.com/news/imported-eq-enus-52047" target="_blank" rel="noopener">EverQuest.com — Housing "how to" guide (launch)</a></li>
+      <li><a href="https://everquest.allakhazam.com/wiki/eq:Player_Housing_in_EverQuest" target="_blank" rel="noopener">Allakhazam — Player Housing in EverQuest</a></li>
+      <li><a href="https://everquest.allakhazam.com/db/zone/746" target="_blank" rel="noopener">Allakhazam — Sunrise Hills zone</a></li>
+      <li><a href="https://everquest.allakhazam.com/db/zone.html?zone=278" target="_blank" rel="noopener">Allakhazam — Guild Hall (neighborhood hall comments)</a></li>
+      <li><a href="https://fanra.fandom.com/wiki/Player_housing" target="_blank" rel="noopener">Fanra's Wiki — Player housing</a></li>
+      <li><a href="https://everquest.fanra.info/wiki/Trophies" target="_blank" rel="noopener">Fanra's EverQuest Wiki — Trophies</a></li>
+      <li><a href="https://everquest.fanra.info/raspers/guides/HoT/Trophy.html" target="_blank" rel="noopener">Rasper's Realm — HoT Trophy Overview</a></li>
+      <li><a href="https://www.bonzz.com/tribute.htm" target="_blank" rel="noopener">Bonzz — EverQuest Tribute System</a></li>
+      <li><a href="https://www.redguides.com/community/threads/patch-notes-10-12-2010-house-of-thule.23074/latest" target="_blank" rel="noopener">HoT launch patch notes (Oct 12, 2010)</a></li>
+    </ul>
+    <p style="margin-top:14px">Key of Swords · Teek Server · Created by Temujin of Teek</p>
+  </div>
+</footer>
+
+<a href="#" class="back-top" title="Back to top" aria-label="Back to top">▲</a>
+
+<script>
+/* ---------- Theme toggle ---------- */
+(function () {
+  const root = document.documentElement;
+  const btn = document.getElementById('themeToggle');
+  let saved = null;
+  try { saved = localStorage.getItem('kos-theme'); } catch (e) {}
+  const apply = (t) => {
+    root.setAttribute('data-theme', t);
+    btn.textContent = t === 'light' ? '☾ Dark' : '☀ Light';
+  };
+  apply(saved || 'dark');
+  btn.addEventListener('click', () => {
+    const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    apply(next);
+    try { localStorage.setItem('kos-theme', next); } catch (e) {}
+  });
+})();
+
+/* ---------- Plot data ---------- */
+const PLOTS = [
+  ["Betwixt Avenue", 84, 7, "8p 4g", 105, 5],
+  ["Brimming Heights", 126, 8, "12p 6g", 120, 6],
+  ["Brimming Way", 84, 9, "8p 4g", 105, 5],
+  ["Brimming Way (101–102, 107)", 168, 3, "16p 8g", 120, 6],
+  ["Brimming Way (113)", 42, 1, "4p 2g", 90, 4],
+  ["Guild Way", 84, 5, "8p 4g", 105, 5],
+  ["Market Street (101–102)", 42, 2, "4p 2g", 90, 4],
+  ["Market Street (103–104)", 21, 2, "2p 1g", 90, 4],
+  ["Market Heights", 168, 3, "16p 8g", 120, 6],
+  ["Park Circle", 126, 8, "12p 6g", 105, 6],
+  ["Terminus Street", 84, 5, "8p 4g", 105, 5],
+  ["Terminus Street (107)", 126, 1, "12p 6g", 120, 6],
+  ["Terminus Heights", 168, 1, "16p 8g", 120, 6],
+  ["Vanward Street", 84, 13, "8p 4g", 105, 5],
+  ["Vanward Street (105, 116)", 21, 2, "2p 1g", 90, 4],
+  ["Vanward Heights", 168, 1, "16p 8g", 120, 6]
+];
+const upkeepVal = (s) => { const m = s.match(/(\d+)p\s*(\d+)g/); return m ? (+m[1]) + (+m[2]) / 10 : 0; };
+
+(function () {
+  const tbody = document.querySelector('#plotTable tbody');
+  let rows = PLOTS.slice();
+  let capFilter = 'all';
+  let sortCol = null, sortDir = 1;
+
+  function render() {
+    const data = rows.filter(r => capFilter === 'all' || String(r[4]) === capFilter);
+    tbody.innerHTML = data.map(r =>
+      `<tr><td>${r[0]}</td><td class="num">${r[1]}</td><td class="num">${r[2]}</td><td class="num">${r[3]}</td><td class="num">${r[4]}</td><td class="num">${r[5]}</td></tr>`
+    ).join('');
+  }
+  document.querySelectorAll('#plotTable th.sortable').forEach((th, i) => {
+    th.addEventListener('click', () => {
+      sortDir = (sortCol === i) ? -sortDir : 1; sortCol = i;
+      rows.sort((a, b) => {
+        let x = a[i], y = b[i];
+        if (i === 3) { x = upkeepVal(x); y = upkeepVal(y); }
+        if (typeof x === 'string') return x.localeCompare(y) * sortDir;
+        return (x - y) * sortDir;
+      });
+      render();
+    });
+  });
+  document.querySelectorAll('#plotFilters button').forEach(b => {
+    b.addEventListener('click', () => {
+      document.querySelectorAll('#plotFilters button').forEach(x => x.classList.remove('on'));
+      b.classList.add('on'); capFilter = b.dataset.cap; render();
+    });
+  });
+  render();
+})();
+
+/* ---------- Trophy data ---------- */
+const TROPHIES = [
+  { tier: 1, zone: "The Feerrott (the Dream)", name: "Trophy of the Fearful Forest", t1: "+50 HP, +25 Poison Resist", t5: "+150 HP, +45 Poison Resist", cost: "11–34" },
+  { tier: 1, zone: "House of Thule, Lower Floors", name: "Trophy of the House", t1: "+10 STR & STR Cap", t5: "+18 STR & STR Cap", cost: "48–81" },
+  { tier: 2, zone: "The Grounds", name: "Trophy of the Garden Path", t1: "+35% Travel Speed", t5: "+55% Travel Speed", cost: "31–55" },
+  { tier: 2, zone: "The Library", name: "Trophy of the Bookkeeper", t1: "+6 Heroic WIS, +50 Endurance", t5: "+14 Heroic WIS, +150 Endurance", cost: "101–187" },
+  { tier: 2, zone: "The Well", name: "Trophy of Dank Waters", t1: "+25 Magic & Cold Resist", t5: "+45 Magic & Cold Resist", cost: "16–45" },
+  { tier: 2, zone: "Erudin Burning", name: "Trophy of Burning Towers", t1: "+6 Heroic INT, +50 Mana", t5: "+14 Heroic INT, +150 Mana", cost: "101–187" },
+  { tier: 3, zone: "House of Thule, Upper Floors", name: "Trophy of the Rooms", t1: "+10 STA & STA Cap", t5: "+18 STA & STA Cap", cost: "39–81" },
+  { tier: 3, zone: "Al'Kabor's Nightmare", name: "Trophy of the Ice Spiral", t1: "+10 WIS & WIS Cap", t5: "+18 WIS & WIS Cap", cost: "39–81" },
+  { tier: 3, zone: "Miragul's Nightmare", name: "Trophy of Phylacteries", t1: "+10 INT & INT Cap", t5: "+18 INT & INT Cap", cost: "39–81" },
+  { tier: 3, zone: "Fear Itself", name: "Trophy of Fearful Dreams", t1: "Damage Shield 2", t5: "Damage Shield 9", cost: "8–54" },
+  { tier: 4, zone: "Morell's Castle", name: "Trophy of Dreams", t1: "+10 AGI & AGI Cap, +12 AC", t5: "+18 AGI & AGI Cap, +30 AC", cost: "40–92" },
+  { tier: 4, zone: "Sanctum Somnium", name: "Trophy of Sleep", t1: "+50 HP/Mana/End, +12 AC", t5: "+150 HP/Mana/End, +30 AC", cost: "13–44" }
+];
+
+(function () {
+  const KEY = 'hot_housing_trophies_v1';
+  const tbody = document.querySelector('#trophyTable tbody');
+  let done = {};
+  try { done = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { done = {}; }
+  let tierFilter = 'all';
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} };
+
+  function render() {
+    tbody.innerHTML = TROPHIES.map((t, i) => {
+      if (tierFilter !== 'all' && String(t.tier) !== tierFilter) return '';
+      const on = !!done[i];
+      return `<tr class="${on ? 'done' : ''}">
+        <td><input type="checkbox" data-i="${i}" ${on ? 'checked' : ''} aria-label="Earned ${t.name}"></td>
+        <td>${t.zone}<br><span class="tag t${t.tier}">HoT Tier ${t.tier}</span></td>
+        <td><b>${t.name}</b><br><span style="color:var(--muted);font-size:15px">Savior of ${t.zone.replace(' (the Dream)','')}</span></td>
+        <td>${t.t1}</td><td>${t.t5}</td><td class="num">${t.cost}</td></tr>`;
+    }).join('');
+    const n = TROPHIES.filter((_, i) => done[i]).length;
+    document.getElementById('trophyCount').textContent = `${n} / ${TROPHIES.length} earned`;
+    document.getElementById('trophyBar').style.width = (n / TROPHIES.length * 100) + '%';
+  }
+  tbody.addEventListener('change', e => {
+    if (e.target.matches('input[type="checkbox"]')) {
+      done[e.target.dataset.i] = e.target.checked; save(); render();
+    }
+  });
+  document.querySelectorAll('[data-tier]').forEach(b => {
+    b.addEventListener('click', () => {
+      document.querySelectorAll('[data-tier]').forEach(x => x.classList.remove('on'));
+      b.classList.add('on'); tierFilter = b.dataset.tier; render();
+    });
+  });
+  document.getElementById('trophyReset').addEventListener('click', () => { done = {}; save(); render(); });
+  render();
+})();
+
+/* ---------- Active nav highlight ---------- */
+(function () {
+  const links = [...document.querySelectorAll('nav.toc a')];
+  const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) {
+        links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id));
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  secs.forEach(s => s && obs.observe(s));
+})();
+</script>
+</body>
+</html>

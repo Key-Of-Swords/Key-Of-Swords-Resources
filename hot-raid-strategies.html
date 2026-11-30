@@ -5,6 +5,7 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>House of Thule — Raid Strategy Vault</title>
+<script>if(localStorage.getItem('kos-theme')==='light')document.documentElement.classList.add('kos-light');</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap');
   :root {
@@ -162,17 +163,17 @@
   .map-coords strong{color:var(--gold-dark);font-family:'Cinzel',serif;font-size:.75rem;letter-spacing:.1em;display:block;margin-bottom:.4rem;}
 </style>
 </head>
-<body class="light-mode">
-<div class="theme-toggle" id="themeToggle" onclick="var isLight=document.body.classList.toggle('light-mode');document.getElementById('optDark').classList.toggle('active',!isLight);document.getElementById('optLight').classList.toggle('active',isLight);">
-  <span class="toggle-option" id="optDark">☾ DARK</span>
-  <span class="toggle-option active" id="optLight">☀ LIGHT</span>
+<body>
+<div class="theme-toggle" id="themeToggle" onclick="toggleTheme()">
+  <span class="toggle-option active" id="optDark">☾ DARK</span>
+  <span class="toggle-option" id="optLight">☀ LIGHT</span>
 </div>
 <header class="site-header">
   <h1>House of Thule</h1>
   <p class="subtitle">Guild Raid Strategy Vault — Teek Server &nbsp;·&nbsp; Key of Swords</p>
   <div class="xpac-badge">Launch Date: TBD</div>
   <div style="margin-top:10px; position:relative; z-index:1;">
-    <a href="https://key-of-swords.github.io/Key-Of-Swords-Resources/hot.html"
+    <a href="hot.html"
        style="display:inline-block; font-family:'Cinzel',serif; font-size:0.75rem; letter-spacing:0.1em; color:var(--gold); background:var(--deep-bg); border:1px solid var(--gold-dark); padding:7px 18px; border-radius:3px; text-decoration:none; transition:color 0.15s, border-color 0.15s;"
        onmouseover="this.style.color='var(--gold-light)';this.style.borderColor='var(--gold)'"
        onmouseout="this.style.color='var(--gold)';this.style.borderColor='var(--gold-dark)'">
@@ -1816,7 +1817,7 @@
 
 </main>
 <footer class="site-footer">
-  House of Thule Raid Strategy Vault &nbsp;·&nbsp; Key of Swords &nbsp;·&nbsp; Teek Server &nbsp;·&nbsp; Strategy compiled from KOS raid experience
+  House of Thule Raid Strategy Vault &nbsp;·&nbsp; Key of Swords &nbsp;·&nbsp; Teek Server &nbsp;·&nbsp; Created by Temujin of Teek
 </footer>
 <script>
   document.addEventListener('DOMContentLoaded', function() {
@@ -1824,6 +1825,22 @@
       if (i > 0) c.classList.add('collapsed');
     });
   });
+</script>
+<script>
+  function setThemeUI(isLight){
+    document.getElementById('optDark').classList.toggle('active',!isLight);
+    document.getElementById('optLight').classList.toggle('active',isLight);
+  }
+  if(document.documentElement.classList.contains('kos-light')){
+    document.documentElement.classList.remove('kos-light');
+    document.body.classList.add('light-mode');
+    setThemeUI(true);
+  }
+  function toggleTheme(){
+    const isLight=document.body.classList.toggle('light-mode');
+    localStorage.setItem('kos-theme', isLight ? 'light' : 'dark');
+    setThemeUI(isLight);
+  }
 </script>
 </body>
 </html>

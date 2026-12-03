@@ -170,7 +170,7 @@
 <header class="site-header">
   <h1>House of Thule</h1>
   <p class="subtitle">Guild Raid Strategy Vault — Teek Server &nbsp;·&nbsp; Key of Swords</p>
-  <div class="xpac-badge">Launch Date: TBD</div>
+  <div class="xpac-badge">Launch Date: December 3, 2026</div>
   <div style="margin-top:10px; position:relative; z-index:1;">
     <a href="https://key-of-swords.github.io/Key-Of-Swords-Resources/hot.html"
        style="display:inline-block; font-family:'Cinzel',serif; font-size:0.75rem; letter-spacing:0.1em; color:var(--gold); background:var(--deep-bg); border:1px solid var(--gold-dark); padding:7px 18px; border-radius:3px; text-decoration:none; transition:color 0.15s, border-color 0.15s;"
@@ -198,7 +198,7 @@
   <ol style="counter-reset:toc-counter 0;">
     <li><a href="#therootsofevil" onclick="document.getElementById('therootsofevil').classList.remove('collapsed')">The Roots of Evil</a> <span class="tier-label">Tier 2</span> — The Grounds</li>
     <li><a href="#terrorinthedark" onclick="document.getElementById('terrorinthedark').classList.remove('collapsed')">Terror in the Dark</a> <span class="tier-label">Tier 2</span> — The Well</li>
-    <li><a href="#thelibrariansnightmare" onclick="document.getElementById('thelibrariansnightmare').classList.remove('collapsed')">The Librarian's Nightmare</a> <span class="tier-label">Tier 2</span> — The Library</li>
+    <li><a href="#thelibrariansnightmare" onclick="document.getElementById('thelibrariansnightmare').classList.remove('collapsed')">The Librarian's Nightmare</a> <span class="tier-label">Tier 2</span> — House of Thule, Lower Floors</li>
     <li><a href="#thetorchesoftruth" onclick="document.getElementById('thetorchesoftruth').classList.remove('collapsed')">The Torches of Truth</a> <span class="tier-label">Tier 2</span> — Erudin Burning</li>
   </ol>
   <div style="display:flex;align-items:center;gap:0;margin:8px 0;"><div style="flex:1;height:1px;background:var(--panel-border);"></div><span style="font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.16em;color:var(--text-muted);padding:2px 10px;border:1px solid var(--panel-border);border-radius:2px;background:var(--deep-bg);white-space:nowrap;">🗝️ UPPER FLOORS / AL'KABOR'S NIGHTMARE / MIRAGUL'S PHYLACTERY</span><div style="flex:1;height:1px;background:var(--panel-border);"></div></div>
@@ -1219,16 +1219,16 @@
 <article class="raid-card collapsed" id="thelibrariansnightmare">
   <div class="raid-card-header" onclick="this.closest('.raid-card').classList.toggle('collapsed')">
     <div>
-      <div class="boss-name">The Librarian's Nightmare — The Library</div>
+      <div class="boss-name">The Librarian's Nightmare — House of Thule, Lower Floors</div>
       <a href="#" class="top-btn" onclick="event.stopPropagation();window.scrollTo({top:0,behavior:'smooth'});return false;">↑ TOP</a>
       <div class="boss-meta">
-        <span><strong>Zone:</strong> The Library</span>
+        <span><strong>Zone:</strong> House of Thule, Lower Floors</span>
         <span><strong>NPC:</strong> The Butler — just inside the front doors of the House of Thule</span>
-        <span><strong>Requirements:</strong> Tier 1 raid flag (Ritual of Terror or Tick Tock)</span>
+        <span><strong>Requirements:</strong> Any Tier 1 raid</span>
         <span><strong>Request Phrase:</strong> &quot;assist&quot;</span>
         <span><strong>Entry Phrase:</strong> &quot;ready&quot;</span>
         <span><strong>Required to Request:</strong> The Stuff of Dreams, Scholar Kintorom's three-task arc &amp; both Tier 1 raids</span>
-        <span style="display:block;"><strong>Note:</strong> Drops 2 Rusty Gate Keys</span>
+        <span style="display:block;"><strong>Note:</strong> Give The Butler the &quot;Words of Opening,&quot; then say &quot;Love is the consumption of self&quot; and &quot;prepared&quot; &middot; Drops 2 Rusty Gate Keys</span>
       </div>
       <div class="badges" style="margin-top:10px;">
         <span class="badge badge-green">Tier 2 Raid</span>
@@ -1240,40 +1240,337 @@
     <div class="section-grid">
       <div class="info-block">
         <h3>Boss Stats</h3>
-        <div class="stat-row"><span class="label">Max Hit</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">Rampage</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">AE Rampage</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">Flurry</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">Summons</span><span class="value"><em>TBD</em></span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">Book dervishes</span></div>
+        <div class="stat-row" style="padding-left:1rem;border-bottom:none;"><span class="label">Max Hit</span><span class="value danger">~18,000</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Immune to all CC</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">Animated books</span></div>
+        <div class="stat-row" style="padding-left:1rem;border-bottom:none;"><span class="label">Max Hit</span><span class="value danger">~18,000</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Immune to root/mez/stun</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">Miss Muffet spider</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Max Hit</span><span class="value danger">~20,000</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">Billy the Piper</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Max Hit</span><span class="value danger">~16,000</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">Rot rats</span></div>
+        <div class="stat-row" style="padding-left:1rem;border-bottom:none;"><span class="label">Max Hit</span><span class="value danger">~10,000</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Immune to mez &amp; stun</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">Book rats</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Mezzable &amp; stunnable</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">The dwarves</span></div>
+        <div class="stat-row" style="padding-left:1rem;border-bottom:none;"><span class="label">Max Hit</span><span class="value danger">~18,000</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Leth is mezzable</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">The Librarian</span></div>
+        <div class="stat-row" style="padding-left:1rem;border-bottom:none;"><span class="label">Max Hit</span><span class="value danger">~22,000</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Doesn't flurry or rampage</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">Librarian book dervish adds</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Max Hit</span><span class="value danger">~15,000</span></div>
       </div>
       <div class="info-block">
-        <h3>Loot — <em>TBD</em></h3>
+        <h3>Loot — a blood-stained chest</h3>
         <ul>
-          <li><em>TBD</em></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95198" target="_blank" rel="noopener">Arcane Library Paperweight ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95384" target="_blank" rel="noopener">Band of Unrequited Love ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94899" target="_blank" rel="noopener">Bauble of Broken Dreams ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95377" target="_blank" rel="noopener">Fairy Tale Longbow ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95475" target="_blank" rel="noopener">Fanciful Dreamguard ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95514" target="_blank" rel="noopener">Fantastical Guardian Shield ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94654" target="_blank" rel="noopener">Garish Faceplate of the Silent Storyteller ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95542" target="_blank" rel="noopener">Guise of the Tuffet-Sitter ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94888" target="_blank" rel="noopener">Scimitar of Elysian Dreams ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94887" target="_blank" rel="noopener">Shawl of Hushed Voices ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95205" target="_blank" rel="noopener">Verecund's Crescent of Light ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94886" target="_blank" rel="noopener">Whiteshoals' Doll ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95197" target="_blank" rel="noopener">Whiteshoals' Drape of Purity ↗</a></li>
+        </ul>
+        <ul style="margin-top:.9rem;">
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94991" target="_blank" rel="noopener">Luminous Dreampiercer ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95199" target="_blank" rel="noopener">Shield of the Deepwater Knights ↗</a></li>
         </ul>
       </div>
     </div>
     <table class="spells-table">
       <thead><tr><th>Source</th><th>Spell</th><th>Type</th><th>Effect</th><th>Counter</th></tr></thead>
       <tbody>
+        <tr><td colspan="5" style="padding:14px 12px 6px;font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;border-bottom:1px solid var(--panel-border);">Phase 1 &mdash; Book Dervishes</td></tr>
         <tr>
+          <td rowspan="3"><strong>Book dervishes</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12171" target="_blank" rel="noopener"><strong class="spell-name">Ale Belch ↗</strong></a></td>
+          <td>Directional 350'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 28000 per tick<br>2: Decrease Attack Speed by 150%<br><strong>3: Increase Poison Counter by 30</strong></td>
           <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12170" target="_blank" rel="noopener"><strong class="spell-name">Blood Soak ↗</strong></a></td>
+          <td>Targeted AE, Tap 0'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 30000</td>
           <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><strong class="spell-name">Flying Knife</strong></td>
+          <td>ST</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 30000</td>
           <td><em>TBD</em></td>
+        </tr>
+        <tr><td colspan="5" style="padding:14px 12px 6px;font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;border-bottom:1px solid var(--panel-border);">Phase 2 &mdash; Animated Books</td></tr>
+        <tr>
+          <td rowspan="2"><strong>Animated books</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12161" target="_blank" rel="noopener"><strong class="spell-name">Librarian's Geas ↗</strong></a></td>
+          <td>ST</td>
+          <td style="color:#e07060;">1: Amnesia (Silence vs Melee Effect)</td>
+          <td>Unavoidable &mdash; the aura drops in between spawns</td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12160" target="_blank" rel="noopener"><strong class="spell-name">Librarian's Hush ↗</strong></a></td>
+          <td>ST</td>
+          <td style="color:#e07060;">1: Silence</td>
+          <td>Unavoidable &mdash; the aura drops in between spawns</td>
+        </tr>
+        <tr><td colspan="5" style="padding:14px 12px 6px;font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;border-bottom:1px solid var(--panel-border);">The Librarian</td></tr>
+        <tr>
+          <td rowspan="5"><strong>The Librarian</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12162" target="_blank" rel="noopener"><strong class="spell-name">Shield of Scrolls ↗</strong></a></td>
+          <td>Self</td>
+          <td style="color:#e07060;">1: Increase Hitpoints by 1000000 per tick<br>2: Increase Chance to Reflect Spell by 100%<br>3: Increase Damage Shield by 500<br><em>Prevent any damage until second story is killed. She cannot be killed until the third story is killed.</em></td>
           <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12167" target="_blank" rel="noopener"><strong class="spell-name">Shadow of Loss ↗</strong></a></td>
+          <td>ST</td>
+          <td style="color:#e07060;">1: Summon Pets: HLBRaidBossSwarmPet x 1 for 15 sec</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12168" target="_blank" rel="noopener"><strong class="spell-name">Swirl of Pages ↗</strong></a></td>
+          <td>PBAE 1,000'</td>
+          <td style="color:#e07060;">1: Decrease HP when cast by 35000<br>2: Decrease Hitpoints by 6000 per tick<br><strong>3: Increase Corruption Counter by 10</strong></td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12165" target="_blank" rel="noopener"><strong class="spell-name">Shared Pain ↗</strong></a></td>
+          <td>ST</td>
+          <td style="color:#e07060;">1: Balance Party Health (0% penalty)</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12163" target="_blank" rel="noopener"><strong class="spell-name">Don't Look at Me ↗</strong></a></td>
+          <td>ST</td>
+          <td style="color:#e07060;">1: Add Proc: Don't Look at Me rate mod 20000<br><em>(causes you to spin away from the Librarian)</em></td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr><td colspan="5" style="padding:14px 12px 6px;font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;border-bottom:1px solid var(--panel-border);">Phase 2 &mdash; Stories</td></tr>
+        <tr>
+          <td rowspan="4"><strong>Miss Muffet spider</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12190" target="_blank" rel="noopener"><strong class="spell-name">Web Tether ↗</strong></a></td>
+          <td>ST</td>
+          <td style="color:#e07060;">1: Slow Push (-300)</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12191" target="_blank" rel="noopener"><strong class="spell-name">Snicker-Snack ↗</strong></a></td>
+          <td>ST</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 40000</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12189" target="_blank" rel="noopener"><strong class="spell-name">Web Tangle ↗</strong></a></td>
+          <td>Directional 250'</td>
+          <td style="color:#e07060;">1: Root<br>2: Decrease Hitpoints by 12000 per tick</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12188" target="_blank" rel="noopener"><strong class="spell-name">Curds and Whey Spray ↗</strong></a></td>
+          <td>Directional 250'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 10000 per tick<br>2: Decrease Attack Speed by 35%<br>3: Decrease Movement by 45%<br><strong>4: Increase Poison Counter by 30</strong></td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td rowspan="3"><strong>Billy the Piper</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12192" target="_blank" rel="noopener"><strong class="spell-name">Call of the Pipes ↗</strong></a></td>
+          <td>ST</td>
+          <td style="color:#e07060;">1: Charm up to level 200</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12194" target="_blank" rel="noopener"><strong class="spell-name">Piper's Dance ↗</strong></a></td>
+          <td>Targeted AE 200'</td>
+          <td style="color:#e07060;">1: Mesmerize (1)</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12193" target="_blank" rel="noopener"><strong class="spell-name">Dark Plague ↗</strong></a></td>
+          <td>Area - PC Only 300'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 10000 per tick<br><strong>2: Increase Disease Counter by 30</strong></td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong>Bones</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12178" target="_blank" rel="noopener"><strong class="spell-name">Bone Rattle ↗</strong></a></td>
+          <td>Targeted AE 300'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 32000</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong>Chirpy</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12180" target="_blank" rel="noopener"><strong class="spell-name">Happy Place ↗</strong></a></td>
+          <td>Targeted AE 250'</td>
+          <td style="color:#e07060;">1: Mesmerize (1) (5 ticks)</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong>Leth</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12181" target="_blank" rel="noopener"><strong class="spell-name">Aura of Why Bother ↗</strong></a></td>
+          <td>PBAE 200'</td>
+          <td style="color:#e07060;">1: Decrease Movement by 50%<br>2: Decrease Attack Speed by 65%<br><strong>3: Increase Corruption Counter by 15</strong></td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong>Mut the Mute</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12184" target="_blank" rel="noopener"><strong class="spell-name">Say Nothing ↗</strong></a></td>
+          <td>ST</td>
+          <td style="color:#e07060;">1: Silence<br><strong>2: Increase Corruption Counter by 15</strong></td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong>Queasy</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12183" target="_blank" rel="noopener"><strong class="spell-name">Achoo! ↗</strong></a></td>
+          <td>Directional 400'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 9000 per tick<br><strong>2: Increase Disease Counter by 20</strong></td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong>Truculence</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12179" target="_blank" rel="noopener"><strong class="spell-name">Petulant Stomp ↗</strong></a></td>
+          <td>PBAE 250'</td>
+          <td style="color:#e07060;">1: Knockback (3) and Toss Up (3)<br>2: Decrease Hitpoints by 27000</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong>Verecund</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12182" target="_blank" rel="noopener"><strong class="spell-name">Too Shy ↗</strong></a></td>
+          <td>Self</td>
+          <td style="color:#5aaa80;">1: Increase Chance to Reflect Spell by 100%</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td rowspan="2"><strong>Whiteshoals</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12187" target="_blank" rel="noopener"><strong class="spell-name">Kiss of Sleep ↗</strong></a></td>
+          <td>ST</td>
+          <td style="color:#e07060;">1: Stun (7.00 sec)<br>2: Decrease Hitpoints by 25000</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12185" target="_blank" rel="noopener"><strong class="spell-name">Whistle ↗</strong></a></td>
+          <td>ST</td>
+          <td style="color:#e07060;">1: Charm up to level 0</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr><td colspan="5" style="padding:14px 12px 6px;font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;border-bottom:1px solid var(--panel-border);">Phase 3 &mdash; Librarian Adds</td></tr>
+        <tr>
+          <td rowspan="3"><strong>Librarian adds</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=12170" target="_blank" rel="noopener"><strong class="spell-name">Blood Soak ↗</strong></a></td>
+          <td>Targeted AE, Tap 0'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 30000</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><strong class="spell-name">Unseen Poison</strong></td>
+          <td>ST</td>
+          <td style="color:#e07060;">1: Viral if Not Cured: Poison Revealed<br><strong>2: Increase Poison Counter by 20</strong></td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><strong class="spell-name">Poison Revealed</strong></td>
+          <td>Area - PC Only 300'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 15000 per tick (8 ticks)</td>
           <td><em>TBD</em></td>
         </tr>
       </tbody>
     </table>
     <div class="phase-header">Emotes</div>
-    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;"><em>TBD</em></p>
+    <div class="phase-block phase-amber">
+      <h4>&quot;As the pages of the book are turned it begins to rip apart. Each page becomes an entire book. All those books begin to swim around with a life of their own.&quot;</h4>
+      <p>Book dervish(es) have spawned.</p>
+    </div>
+    <div class="phase-block phase-amber">
+      <h4>&quot;A warm breeze passes down the aisles of the library, like a long held breath released with a great, sad, sigh.&quot;</h4>
+      <p>&quot;Words of Opening&quot; has been looted.</p>
+    </div>
+    <div class="phase-block phase-amber">
+      <h4>The butler's voice, frail and cracking, comes wafting weakly across the library, &quot;Do what she wants... Read her books...&quot;</h4>
+      <p>End of the 4-minute &quot;animated book&quot; timer, silence aura goes away.</p>
+    </div>
+    <div class="phase-block phase-amber">
+      <h4>&quot;A muffled scream permeates the library. When it is suddenly cut short, the silence becomes loud.&quot;</h4>
+      <p>Miss Muffet spawns.</p>
+    </div>
+    <div class="phase-block phase-amber">
+      <h4>&quot;a spider leaps on its most hated foe!&quot;</h4>
+      <p>Miss Muffet spider warps to its target.</p>
+    </div>
+    <div class="phase-block phase-amber">
+      <h4>&quot;The sound of reedy piping sweeps through the stacks. Distant squeaking noises can be heard shortly after the pipe sounds fade.&quot;</h4>
+      <p>The Piper spawns.</p>
+    </div>
+    <div class="phase-block phase-amber">
+      <h4>A deep voice rumbles, 'I guess it's off to work we go. I'd rather just stay here and rest.'</h4>
+      <p>The dwarves spawn.</p>
+    </div>
     <div class="phase-header">Overview</div>
-    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;"><em>TBD</em></p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;">Collect ground spawns in the lower level.<br>Click them one at a time to spawn book dervishes.<br>Kill the dervishes until one drops a &quot;Words of Opening&quot;. Stop clicking ground spawns at this point.<br>Head to The Butler, give him the &quot;Words of Opening&quot;, say &quot;Love is the consumption of self&quot; then &quot;prepared&quot;.<br>Kill &quot;an animated book&quot; until an emote goes off and they stop spawning. Until then they will spawn about one every minute.<br>During this phase, the raid will be hit with an unavoidable amnesia/silence aura. This aura will drop in between spawns. This goes on for 4 minutes.<br>After the aura drops, the animated books will continue to spawn until the first story has been defeated.<br>Click pedestals on the 2nd floor to spawn mobs. Either a &quot;story&quot; or 1-4 dervishes will spawn. These will spawn at the clicker's location.<br>Kill three &quot;stories&quot; to complete this phase.<br>As the raid is killing stories, the Librarian will attack but will not take any damage until the second story is killed. She cannot be killed until the third story is killed.<br>OT/Kite the Librarian while the raid kills the three stories.<br>The Librarian will port to random spots in the zone and take the top 6 people on her hate list with her.<br>Once the three stories are killed, bring the Librarian down to 10%. She must be near The Butler when she reaches 10% or the event can bug.</p>
+    <div class="phase-header">Event Timers</div>
+    <table class="spells-table" style="margin-bottom:1.5rem;">
+      <thead><tr><th>Time</th><th>Event</th></tr></thead>
+      <tbody>
+        <tr><td><strong class="spell-name">4:00</strong></td><td>Saying &quot;prepared&quot; starts a 4-minute timer. The raid is hit with an unavoidable amnesia/silence aura while animated books spawn one at a time. Ends with the &quot;Read her books&quot; emote.</td></tr>
+      </tbody>
+    </table>
+    <div class="phase-header">Positioning</div>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;">The Librarian must be near The Butler when she reaches 10%.</p>
+    <div class="phase-header">Failure / Reset</div>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;">Each pedestal must be clicked within a certain time or the event will reset.</p>
     <div class="ornament-divider">Strategy</div>
     <div class="strategy-box">
       <h3>KOS Raid Strategy</h3>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">Phase 1</div>
       <ol style="counter-reset:strat 0;">
-        <li><em>TBD</em></li>
+        <li>Pick up the 8 ground spawns on the lower level (appears as books on the ground).</li>
+        <li>Right click one book at a time to spawn 1-2 dervishes.</li>
+        <li>Kill these until &quot;Words of Opening&quot; drops. Stop clicking books once this has been looted.</li>
+      </ol>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">Phase 2</div>
+      <ol style="counter-reset:strat 3;">
+        <li>Raid moves to the upper floors.</li>
+        <li>Head to The Butler, give him the &quot;Words of Opening&quot;, say &quot;Love is the consumption of self&quot; then &quot;prepared&quot;.</li>
+        <li>Move into the room and stay at the bottom of the spiral staircase, just inside the doorway.</li>
+        <li>Saying &quot;prepared&quot; starts a 4-minute timer, where the raid will be silenced (amnesia &amp; silence). These are unavoidable.</li>
+        <li>During this timer, mobs called &quot;an animated book&quot; will spawn one at a time. The silence aura will drop in between spawns.</li>
+        <li>These spawns are timed and will spawn regardless of if the previous mob is killed.</li>
+        <li>After 4 minutes, an emote will fire signaling the end of the silence/amnesia aura. However, the animated books will continue to spawn.</li>
+        <li>A group will be assigned to handle the animated books as the raid deals with the adds in the next step.</li>
+        <li>Following the &quot;Read her books&quot; emote, the raid will begin the process of spawning books.</li>
+        <li>Someone will be assigned to click the pedestals on the second floor to spawn adds.</li>
+        <li>Pedestals must be clicked within a certain time, if not clicked in that time period, the event will reset.</li>
+        <li>After clicking the first pedestal, Chief Librarian will spawn on the top floor. She does not aggro immediately, but will aggro within 1-2 minutes.</li>
+        <li>A group will be assigned to handle the Chief Librarian.</li>
+        <li>Chief Librarian must be kited/OT until all three stories are killed. She will not take any damage until the second story is killed, and cannot be killed until the third story is killed.</li>
+        <li>Clicking the pedestals will either spawn a &quot;story&quot; or 1-4 book dervishes, same as Phase 1.</li>
+        <li>The following three stories will need to be killed to complete the phase: Miss Muffet, The Piper &amp; The Dwarves. They will spawn in a random order.</li>
+      </ol>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">Phase 3</div>
+      <ol style="counter-reset:strat 19;">
+        <li>After killing the three stories The Chief Librarian will now take damage.</li>
+        <li>She will spawn adds at 80%, 65%, 50%, 35% and 20%.</li>
+        <li>Kill the adds as they spawn, then back on Chief Librarian.</li>
+        <li>Adds hit for 15k and cast Blood Soak, Unseen Poison &amp; Poison Revealed.</li>
+        <li>Take the Chief Librarian to 10% for the win. She must be near The Butler when she reaches 10% or the event can bug.</li>
       </ol>
     </div>
   </div>
@@ -1288,11 +1585,11 @@
       <div class="boss-meta">
         <span><strong>Zone:</strong> Erudin Burning</span>
         <span><strong>NPC:</strong> Spirit of Erud — south of the docks</span>
-        <span><strong>Requirements:</strong> Tier 1 raid flag (Ritual of Terror or Tick Tock)</span>
+        <span><strong>Requirements:</strong> Any Tier 1 raid</span>
         <span><strong>Request Phrase:</strong> &quot;willing&quot;</span>
-        <span><strong>Entry Phrase:</strong> &quot;Ready to go!&quot;</span>
+        <span><strong>Entry Phrase:</strong> &quot;go&quot;</span>
         <span><strong>Required to Request:</strong> The Illuminating Truth, all five Erudin Burning partisan tasks &amp; both Tier 1 raids</span>
-        <span style="display:block;"><strong>Note:</strong> Entry phrase is said at the port · Drops 3 Rusty Gate Keys</span>
+        <span style="display:block;"><strong>Note:</strong> Entry phrase is said at the port &middot; Drops 3 Rusty Gate Keys</span>
       </div>
       <div class="badges" style="margin-top:10px;">
         <span class="badge badge-green">Tier 2 Raid</span>
@@ -1304,40 +1601,359 @@
     <div class="section-grid">
       <div class="info-block">
         <h3>Boss Stats</h3>
-        <div class="stat-row"><span class="label">Max Hit</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">Rampage</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">AE Rampage</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">Flurry</span><span class="value"><em>TBD</em></span></div>
-        <div class="stat-row"><span class="label">Summons</span><span class="value"><em>TBD</em></span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">Skeletons</span></div>
+        <div class="stat-row" style="padding-left:1rem;border-bottom:none;"><span class="label">Max Hit</span><span class="value danger">~14,000</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Summon</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">Lanken Rjarn</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Max Hit</span><span class="value danger">~18,000</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">a corpse hulk</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Max Hit</span><span class="value danger">~17,000</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">a skeleton bruiser</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Max Hit</span><span class="value danger">~15,000</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">an animated warrior</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Max Hit</span><span class="value danger">~14,000</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">Ghanlin Skyfire</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Max Hit</span><span class="value danger">~18,000</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">Terris Thule</span></div>
+        <div class="stat-row" style="padding-left:1rem;border-bottom:none;"><span class="label">Max Hit</span><span class="value danger">~22,000</span></div>
+        <div class="stat-row" style="padding-left:1rem;border-bottom:none;"><span class="label">Flurries</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">AE Rampage (occasionally)</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">a nightmare goblin</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Max Hit</span><span class="value danger">~13,000</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">a nightmare gargoyle</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Max Hit</span><span class="value danger">~13,000</span></div>
+        <div class="stat-row" style="border-bottom:none;padding-top:.7rem;"><span class="label" style="color:var(--text-primary);font-weight:600;font-size:.92rem;">Bone Servant</span></div>
+        <div class="stat-row" style="padding-left:1rem;"><span class="label">Max Hit</span><span class="value danger">~16,000</span></div>
       </div>
       <div class="info-block">
-        <h3>Loot — <em>TBD</em></h3>
+        <h3>Loot — an ornate chest</h3>
         <ul>
-          <li><em>TBD</em></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94992" target="_blank" rel="noopener">Blessed Scepter of Prexus ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95364" target="_blank" rel="noopener">Book-Keep of Erud's Apprentice ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94658" target="_blank" rel="noopener">Choker of the Sullied Palace ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94717" target="_blank" rel="noopener">Cinch of the Deepest Waters ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94805" target="_blank" rel="noopener">Coldrage Hateblade ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94657" target="_blank" rel="noopener">Collar of the Crimson Hands Conscript ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94990" target="_blank" rel="noopener">Collar of the Vicarious Torchbearer ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94653" target="_blank" rel="noopener">Erud's Ensorcelled Cane ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95251" target="_blank" rel="noopener">Knowledge, Weight of Erud's Dreams ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94991" target="_blank" rel="noopener">Luminous Dreampiercer ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95413" target="_blank" rel="noopener">Paineel's Crest, Ring of the Heretic ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95199" target="_blank" rel="noopener">Shield of the Deepwater Knights ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94716" target="_blank" rel="noopener">Weepsea, Solidified Tear of Prexus ↗</a></li>
+        </ul>
+        <ul style="margin-top:.9rem;">
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95198" target="_blank" rel="noopener">Arcane Library Paperweight ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=95514" target="_blank" rel="noopener">Fantastical Guardian Shield ↗</a></li>
+          <li><a class="spell-link" href="https://everquest.allakhazam.com/db/item.html?item=94654" target="_blank" rel="noopener">Garish Faceplate of the Silent Storyteller ↗</a></li>
         </ul>
       </div>
     </div>
     <table class="spells-table">
       <thead><tr><th>Source</th><th>Spell</th><th>Type</th><th>Effect</th><th>Counter</th></tr></thead>
       <tbody>
+        <tr><td colspan="5" style="padding:14px 12px 6px;font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;border-bottom:1px solid var(--panel-border);">Phase 1 &mdash; Lanken Rjarn</td></tr>
         <tr>
+          <td><strong>Skeleton mages</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23425" target="_blank" rel="noopener"><strong class="spell-name">Heavy Viscosity ↗</strong></a></td>
+          <td>PBAE 85'</td>
+          <td style="color:#e07060;">1: Decrease Movement by 200%<br>2: Decrease Hitpoints by 3000 per tick.<br><strong>3: Increase Curse Counter by 15</strong></td>
           <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td rowspan="6"><strong>Lanken Rjarn</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23422" target="_blank" rel="noopener"><strong class="spell-name">Earth Skin ↗</strong></a></td>
+          <td>Self</td>
+          <td style="color:#5aaa80;">1: Mitigate Melee Damage by 50%, 500000 total<br>2: Mitigate Spell Damage by 50%, 500000 total</td>
           <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23420" target="_blank" rel="noopener"><strong class="spell-name">Cutback ↗</strong></a></td>
+          <td>ST 72'</td>
+          <td style="color:#e07060;">1: Cap Hitpoints (25%)</td>
           <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23418" target="_blank" rel="noopener"><strong class="spell-name">Forceful Expulsion ↗</strong></a></td>
+          <td>ST 240'</td>
+          <td style="color:#e07060;">1: Decrease HP when cast by 20000<br>2: Slow Push (350)</td>
           <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23423" target="_blank" rel="noopener"><strong class="spell-name">Slow Burn ↗</strong></a></td>
+          <td>ST 120'</td>
+          <td style="color:#e07060;">1: Slow Push (120)<br>2: Decrease Hitpoints by 9000 per tick.</td>
           <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23419" target="_blank" rel="noopener"><strong class="spell-name">Tunnel Fire ↗</strong></a></td>
+          <td>PBAE 125'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 12000 per tick.<br>2: Decrease HP when cast by 20000</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23424" target="_blank" rel="noopener"><strong class="spell-name">Tunnel Magma ↗</strong></a></td>
+          <td>PBAE 125'</td>
+          <td style="color:#e07060;">1: Decrease HP when cast by 35000<br>2: Decrease Hitpoints by 12000 per tick.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr><td colspan="5" style="padding:14px 12px 6px;font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;border-bottom:1px solid var(--panel-border);">Phase 2 &mdash; Ghanlin Skyfire</td></tr>
+        <tr>
+          <td rowspan="5"><strong>Ghanlin Skyfire</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23430" target="_blank" rel="noopener"><strong class="spell-name">Hands of the Wind ↗</strong></a></td>
+          <td>Self</td>
+          <td style="color:#5aaa80;">1: Increase ATK by 2000<br>2: Increase Attack Speed by 100%</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23427" target="_blank" rel="noopener"><strong class="spell-name">Hurricane Gutslash ↗</strong></a></td>
+          <td>PBAE 81'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 20000.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23428" target="_blank" rel="noopener"><strong class="spell-name">Immovable Sky ↗</strong></a></td>
+          <td>ST 90'</td>
+          <td style="color:#e07060;">1: Stun (10.00 sec/110)<br>2: Decrease Hitpoints by 7500 per tick.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23429" target="_blank" rel="noopener"><strong class="spell-name">Scattered Comets ↗</strong></a></td>
+          <td>PBAE 125'</td>
+          <td style="color:#e07060;">1: Knockback (5) and Toss Up (3)<br>2: Decrease Hitpoints by 45000.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23426" target="_blank" rel="noopener"><strong class="spell-name">Shimmering Gutslash ↗</strong></a></td>
+          <td>ST 48'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 7000.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr><td colspan="5" style="padding:14px 12px 6px;font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;border-bottom:1px solid var(--panel-border);">Phase 3 &mdash; Markus Jaevins</td></tr>
+        <tr>
+          <td><strong>Animated defenders</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23442" target="_blank" rel="noopener"><strong class="spell-name">Zombie Slash ↗</strong></a></td>
+          <td>ST 42'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 5500.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong>Deepwater traitors</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23438" target="_blank" rel="noopener"><strong class="spell-name">Traitor's Vengeance ↗</strong></a></td>
+          <td>PBAE 43'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 9200.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td rowspan="2"><strong>Heretic fellblades</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23441" target="_blank" rel="noopener"><strong class="spell-name">Blood Explosion ↗</strong></a></td>
+          <td>PBAE 43'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 9100 per tick.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23440" target="_blank" rel="noopener"><strong class="spell-name">Diseased Constriction ↗</strong></a></td>
+          <td>ST 42'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 7000 per tick.<br>2: Decrease All Resists by 1000</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td rowspan="4"><strong>Markus Jaevins</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23434" target="_blank" rel="noopener"><strong class="spell-name">Display of Power ↗</strong></a></td>
+          <td>PBAE 750'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 22000 per tick.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23437" target="_blank" rel="noopener"><strong class="spell-name">Governance of Steel ↗</strong></a></td>
+          <td>ST 120'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 30000.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23436" target="_blank" rel="noopener"><strong class="spell-name">Incarceration ↗</strong></a></td>
+          <td>ST 120'</td>
+          <td style="color:#e07060;">1: Stun (6.00 sec)<br>2: Decrease Hitpoints by 12000 per tick.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23435" target="_blank" rel="noopener"><strong class="spell-name">Writ of Silence ↗</strong></a></td>
+          <td>PBAE 125'</td>
+          <td style="color:#e07060;">1: Silence</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr><td colspan="5" style="padding:14px 12px 6px;font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;border-bottom:1px solid var(--panel-border);">Phase 4 &mdash; Terris Thule</td></tr>
+        <tr>
+          <td><strong>Nightmare treants</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23458" target="_blank" rel="noopener"><strong class="spell-name">Burning Woods ↗</strong></a></td>
+          <td>ST 36'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 10000.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong>Nightmare bats</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23456" target="_blank" rel="noopener"><strong class="spell-name">Gargoyles' Might ↗</strong></a></td>
+          <td>ST 60'</td>
+          <td style="color:#e07060;">1: Knockback (6) and Toss Up (3)<br>2: Decrease Hitpoints by 9100.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td><strong>Nightmare goblins</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23457" target="_blank" rel="noopener"><strong class="spell-name">Nightmare Nudge ↗</strong></a></td>
+          <td>ST 60'</td>
+          <td style="color:#e07060;">1: Slow Push (100)</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr class="spell-divider"><td colspan="5" style="padding:0;line-height:0;font-size:0;border-bottom:2px solid var(--gold-dark);"></td></tr>
+        <tr>
+          <td rowspan="11"><strong>Terris Thule</strong></td>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23443" target="_blank" rel="noopener"><strong class="spell-name">Veil of Dreams ↗</strong></a></td>
+          <td>Self</td>
+          <td style="color:#5aaa80;">1: Increase Absorb Damage by 1000000<br>2: Increase Absorb Magic Damage by 1000000<br><em>(1 million HP rune applied each time Terris ports)</em></td>
+          <td>Keep DPS high to get through the rune before she ports again</td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23446" target="_blank" rel="noopener"><strong class="spell-name">Rapid Movement ↗</strong></a></td>
+          <td>Self</td>
+          <td style="color:#5aaa80;">1: Increase ATK by 200<br>2: Increase Flurry Chance by 70%<br>3: Increase Attack Speed by 200%</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23444" target="_blank" rel="noopener"><strong class="spell-name">Closing Eyes ↗</strong></a></td>
+          <td>ST 240'</td>
+          <td style="color:#e07060;">1: Blindness (1)<br>2: Cap Mana (75%)<br>3: Decrease Hitpoints by 14000 per tick.<br><strong>4: Increase Corruption Counter by 30</strong></td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23454" target="_blank" rel="noopener"><strong class="spell-name">Dream of Falling ↗</strong></a></td>
+          <td>PBAE 56'</td>
+          <td style="color:#e07060;">1: Knockback (6) and Toss Up (3)<br>2: Decrease Hitpoints by 10000.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23448" target="_blank" rel="noopener"><strong class="spell-name">Neverending Sleep ↗</strong></a></td>
+          <td>ST 240'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 13500 per tick.<br><strong>2: Increase Curse Counter by 30</strong></td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23449" target="_blank" rel="noopener"><strong class="spell-name">Strike of Slumber ↗</strong></a></td>
+          <td>ST 120'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 50000.<br>2: Knockback (5) and Toss Up (3)<br>3: Stun (8.00 sec)</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23445" target="_blank" rel="noopener"><strong class="spell-name">Subconscious Flame ↗</strong></a></td>
+          <td>PBAE 250'</td>
+          <td style="color:#e07060;">1: Inhibit Melee Attacks by (50%)<br>2: Decrease Hitpoints by 15000 per tick.</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23451" target="_blank" rel="noopener"><strong class="spell-name">Abrupt Awakening ↗</strong></a></td>
+          <td>PBAE 125'</td>
+          <td style="color:#e07060;">1: Cancel Magic - Beneficial Only (x7)</td>
+          <td>Move 125' away within 10 seconds of the emote</td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23452" target="_blank" rel="noopener"><strong class="spell-name">Negation ↗</strong></a></td>
+          <td>PBAE 250'</td>
+          <td style="color:#e07060;">1: Cancel Magic - Beneficial Only (x1)</td>
+          <td>Move 250' away</td>
+        </tr>
+        <tr>
+          <td><strong class="spell-name">Servant's Loyalty</strong></td>
+          <td><em>TBD</em></td>
+          <td style="color:#e07060;"><em>TBD</em> (90-second duration)</td>
+          <td><em>TBD</em></td>
+        </tr>
+        <tr>
+          <td><a class="spell-link" href="https://everquest.allakhazam.com/db/spell.html?spell=23463" target="_blank" rel="noopener"><strong class="spell-name">Elimination of Nightmares ↗</strong></a></td>
+          <td>PBAE 25,000'</td>
+          <td style="color:#e07060;">1: Decrease Hitpoints by 500000 per tick.<br><em>(cast on everyone in the zone &mdash; event failure)</em></td>
+          <td>Don't leave Terris idle; torch bearers must get back to the roof within 90 seconds</td>
         </tr>
       </tbody>
     </table>
     <div class="phase-header">Emotes</div>
-    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;"><em>TBD</em></p>
+    <div class="phase-block phase-red">
+      <h4>"Terris Thule says 'Back away, adventurers, or you shall be punished!'"</h4>
+      <p>Emote before the 7-slot debuff.</p>
+    </div>
     <div class="phase-header">Overview</div>
-    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;"><em>TBD</em></p>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;">Speak to the Spirit of Erud to spawn each phase.<br>Four torch bearers will be selected.<br>Fight your way to Lanken Rjarn in the tunnel.<br>Torch bearers move into close vicinity of Lanken Rjarn to make him killable.<br>Torch bearers move into close vicinity of Ghanlin Skyfire to make him killable.<br>Torch bearers move into close vicinity of Markus Jaevins &amp; adds to make them killable.<br>Fight Terris Thule to 10% as she warps around the library and fend off her adds.<br>Four torch bearers must stay on the roof the entire Terris Thule fight.<br>Kill Terris Thule after she ports to the roof at 10%.</p>
+    <div class="phase-header">Event Timers</div>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;">N/A</p>
+    <div class="phase-header">Positioning</div>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;">Torch bearers must remain on the roof for the entirety of the Terris Thule fight (Phase 4).</p>
+    <div class="phase-header">Zone Map &mdash; Terris Thule (Phase 4)</div>
+    <div style="text-align:center;margin-bottom:1.5rem;">
+      <a href="Fantasy_map_of_ruined_city_c4305dad.jpg" target="_blank" rel="noopener" title="Open full-size map" style="display:inline-block;max-width:560px;width:100%;background:var(--panel-bg);border:1px solid var(--panel-border);border-radius:4px;padding:10px;">
+        <img src="Fantasy_map_of_ruined_city_c4305dad.jpg" alt="Terris Thule phase 4 map" loading="lazy" style="display:block;width:100%;height:auto;border-radius:2px;">
+      </a>
+      <div style="margin-top:.7rem;font-size:.9rem;color:var(--text-secondary);">
+        <span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#6f8fff,#1d3bb3);vertical-align:-1px;margin-right:5px;"></span>Terris Thule port locations
+        &nbsp;&middot;&nbsp;
+        <span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffd27a,#c08a1e);vertical-align:-1px;margin-right:5px;"></span>Torch bearers (library roof)
+      </div>
+      <div style="margin-top:.3rem;font-size:.8rem;color:var(--text-muted);font-style:italic;">Click the map to open it full size.</div>
+    </div>
+    <div class="phase-header">Failure / Reset</div>
+    <p style="font-size:.95rem;color:var(--text-secondary);line-height:1.6;margin-bottom:1.5rem;">If Terris Thule is left idle for too long or the torch bearers fail to return to the roof within the allotted timeframe, the spell &quot;Elimination of Nightmares&quot; is cast on everyone in the zone.</p>
     <div class="ornament-divider">Strategy</div>
     <div class="strategy-box">
       <h3>KOS Raid Strategy</h3>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">Before You Start</div>
       <ol style="counter-reset:strat 0;">
-        <li><em>TBD</em></li>
+        <li>There are 4 phases to this event.</li>
+        <li>Assign 4 torch bearers and a mage.</li>
+        <li>Torch bearers speak with the Spirit of Erud to obtain the torches. DO NOT SAY &quot;READY&quot; UNTIL THE RAID IS READY.</li>
+      </ol>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">Phase 1 &mdash; Lanken Rjarn</div>
+      <ol style="counter-reset:strat 3;">
+        <li>Say &quot;ready&quot; once the raid is ready to begin phase 1.</li>
+        <li>Each mini-boss will be activated by the 4 torch bearers standing in close proximity to the mini-boss.</li>
+        <li>When the name changes to a Gargoyle form, it is killable.</li>
+        <li>Three sets of four skeletons spawn in the tunnel and are perma-rooted.</li>
+        <li>Skeletons consist of fighters, scrappers &amp; mages. All hit for 14k.</li>
+        <li>In addition to the perma-rooted skeletons, one Skeleton Tunneler will spawn every minute. Hits for 14k.</li>
+        <li>The third set of skeletons contains Lanken Rjarn.</li>
+        <li>Torch bearers will need to move into close proximity to change him into a gargoyle, at which point he will be killable. Lanken hits for ~14k.</li>
+        <li>Once Lanken dies, the phase is completed and will need to be repeated unless a new instance is pulled.</li>
+      </ol>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">Phase 2 &mdash; Ghanlin Skyfire</div>
+      <ol style="counter-reset:strat 12;">
+        <li>Say &quot;ready&quot; to Erud.</li>
+        <li>Ghanlin Skyfire spawns along with three portals.</li>
+        <li>Ghanlin will port from portal to portal spawning adds. Torch bearers need to stay close to him to keep him killable. He hits for ~18k.<br>1. Top of steps - a corpse hulk, hits for ~17k and spawns once every minute.<br>2. East side - a skeleton bruiser, hits for ~15k and spawns once every 30 seconds.<br>3. West side - two animated warriors, hit for ~14k and spawn once every 45 seconds.</li>
+        <li>Once Ghanlin dies, the phase is completed and will need to be repeated unless a new instance is pulled.</li>
+      </ol>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">Phase 3 &mdash; Markus Jaevins</div>
+      <ol style="counter-reset:strat 16;">
+        <li>Say &quot;ready&quot; to Erud.</li>
+        <li>Markus Jaevins and a number of non-hostile mobs spawn and roam around the building. Each will have short range AE.<br>1. an animated defender - single target 5k dd<br>2. a deepwater traitor - 35' range 9k AE<br>3. a heretic fellblade - 35' range 9k dot AE and single target 7k dot</li>
+        <li>Adds can respawn if Markus is not killed fast enough.</li>
+        <li>Once Markus dies, the phase is completed and will need to be repeated unless a new instance is pulled.</li>
+      </ol>
+      <div style="font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-transform:uppercase;margin:.8rem 0 .5rem;">Phase 4 &mdash; Terris Thule</div>
+      <ol style="counter-reset:strat 20;">
+        <li>Four torch bearers and a mage move to the roof. They will stay here the entire fight.</li>
+        <li>Terris spawns, goes through some dialogue and moves to one of 5 locations.</li>
+        <li>Terris hits for 22k, flurries, AE rampage (rarely).</li>
+        <li>After about one minute she ports to a different location and spawns 4-5 adds that hit for ~13k.</li>
+        <li>Each location spawns unique adds.<br>1. The ruins to the northwest of the library - Treants, cast single target 10k dd, can be rooted.<br>2. The ruins to the southwest of the library - Bats, cast single target 9k dd with flux, can be rooted.<br>3. The stairway to the south of the library - Gargoyles, cast single target 9k dd with flux, can be rooted.<br>4. The balcony of the building east of the library - Goblins, cast a slow push, can be rooted.<br>5. The area immediately south of the library - Skeletons, hit 16k and are immune to cc.</li>
+        <li>Each time Terris ports, she receives a 1 million HP rune. Need to keep the DPS high to do any real damage before she ports again.</li>
+        <li>When she ports south of the library, she gives the following emote: Terris Thule says 'Back away, adventurers, or you shall be punished!'</li>
+        <li>You have 10 seconds to move 125' or you will get hit with a 7-slot debuff. Anyone within 250' will lose one buff. She will also mitigate damage in this location.</li>
+        <li>Use burns while she is in this location (south of the library).</li>
+        <li>Torch bearers will get randomly ported and have 90 seconds to get back or the event fails. Have the mage COTH them back. Torch bearers will also be snared from the torches.</li>
+        <li>At 10%, Terris will port to the roof, all existing adds will despawn and new adds will spawn until she dies. She will also cast her 7-slot (125') and 1-slot (250') debuffs.</li>
+        <li>Kill Terris for the win.</li>
       </ol>
     </div>
   </div>
